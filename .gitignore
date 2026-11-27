@@ -1,0 +1,9 @@
+.lake/
+.tools/
+.openai/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+/law-lean-atlas.zip

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#13213b" />
+    <title>法条关系检查 · 律览</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="compare.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到法条关系检查</a>
+    <header class="top">
+      <div class="frame topin">
+        <a class="brand" href="../"
+          ><img src="../mark.svg" alt="" width="34" height="34" />律览</a
+        >
+        <nav aria-label="研究工具">
+          <a href="../">关系图谱</a
+          ><a href="./" aria-current="page">法条关系检查</a
+          ><a href="../civil/">民法典研究台</a><a href="../tax/">税法测算</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="frame study" tabindex="-1">
+      <section class="intro">
+        <div>
+          <h1>法条关系检查</h1>
+          <p>选择两条法条，核对引用依据、规则前提和可以复现的模型结论。</p>
+        </div>
+        <div class="metrics" aria-label="数据覆盖">
+          <div>
+            <strong id="total-articles">—</strong><small>可选法条</small>
+          </div>
+          <div><strong id="total-rules">—</strong><small>条件规则</small></div>
+        </div>
+      </section>
+      <form id="selection" class="picker paper" aria-label="选择两条法条">
+        <div class="fields">
+          <fieldset>
+            <legend><span class="letter">A</span> 第一条法条</legend>
+            <div class="inputs">
+              <label>法律<select id="law-a"></select></label
+              ><label
+                >条号<input
+                  id="num-a"
+                  type="number"
+                  min="1"
+                  required
+                  step="1"
+                  inputmode="numeric"
+              /></label>
+            </div>
+          </fieldset>
+          <button
+            type="button"
+            class="swap"
+            id="swap"
+            aria-label="互换两条法条"
+            title="互换两条法条"
+          >
+            ⇄
+          </button>
+          <fieldset>
+            <legend><span class="letter alt">B</span> 第二条法条</legend>
+            <div class="inputs">
+              <label>法律<select id="law-b"></select></label
+              ><label
+                >条号<input
+                  id="num-b"
+                  type="number"
+                  min="1"
+                  required
+                  step="1"
+                  inputmode="numeric"
+              /></label>
+            </div>
+          </fieldset>
+          <button class="run" type="submit" id="run" disabled>检查关系</button>
+        </div>
+        <div class="shortcuts">
+          <span>试一组</span>
+          <a href="#civil:626/civil:510">合同价款与补充协议</a>
+          <a href="#civil:54/vat:5">个体工商户与增值税</a>
+          <a href="#civil:18/civil:17">年龄与行为能力</a>
+          <a href="#vat:23/vat:23">同条内的起征点规则</a>
+        </div>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite">
+        正在读取四法语料…
+      </p>
+      <div id="results" hidden>
+        <section class="pair" aria-label="选中法条">
+          <article id="card-a" class="law-card paper"></article>
+          <article id="card-b" class="law-card paper"></article>
+        </section>
+        <section class="paper panel" aria-labelledby="evidence-title">
+          <h2 id="evidence-title">条文关联依据</h2>
+          <div id="evidence"></div>
+        </section>
+        <section class="paper panel model" aria-labelledby="logic-title">
+          <h2 id="logic-title">适用条件对照</h2>
+          <p class="sub" id="rule-scope"></p>
+          <div class="pair" id="rule-selection">
+            <div id="rule-a"></div>
+            <div id="rule-b"></div>
+          </div>
+          <div id="verdict" aria-live="polite"></div>
+          <section id="chain-lab"></section>
+          <details class="method">
+            <summary>计算口径与原生 Lean 复核</summary>
+            <p>
+              全量索引记录每对规则的四种真假组合，由原生 Lean 独立核对。求解时将自然数按阈值分段，并在关联口径相同的条文间共享事实。如果实时搜索达到预算，网页保留索引结论，并标明未找到本次示例。
+            </p>
+            <p>在项目根目录运行以下命令，使用同一份规则数据在本地复核。</p>
+            <code id="cmd"></code>
+            <p><a href="./lean-relations.zip" download>下载 Lean 源码、全量规则与复核说明</a></p>
+          </details>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

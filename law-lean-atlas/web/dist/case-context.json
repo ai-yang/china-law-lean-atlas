@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "a": "civil:18#1",
+      "b": "civil:21#1",
+      "guard": [
+        "not",
+        [
+          "and",
+          [
+            "f",
+            "civil:18|能完全辨认自己行为"
+          ],
+          [
+            "f",
+            "civil:capacity|不能辨认自己行为"
+          ]
+        ]
+      ],
+      "context": "同一自然人、同一行为时点和同一次辨认能力认定。事实不明时暂不合并。",
+      "reason": "同一次认定不能同时给出“能完全辨认自己行为”与“不能辨认自己行为”。这两项在逐条规则中原先是可以独立赋值的事实。",
+      "sources": [
+        {
+          "article": "civil:18",
+          "quote": "成年人为完全民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第18条"
+        },
+        {
+          "article": "civil:21",
+          "quote": "不能辨认自己行为的成年人为无民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第21条"
+        }
+      ],
+      "basis": "民事行为能力专用模型 CivilCode.Capacity.classify 使用互斥的不能辨认、部分辨认和完全辨认三种状态。"
+    },
+    {
+      "a": "civil:18#1",
+      "b": "civil:22#1",
+      "guard": [
+        "not",
+        [
+          "and",
+          [
+            "f",
+            "civil:18|能完全辨认自己行为"
+          ],
+          [
+            "f",
+            "civil:capacity|仅能部分辨认自己行为"
+          ]
+        ]
+      ],
+      "context": "同一自然人、同一行为时点和同一次辨认能力认定。事实不明时暂不合并。",
+      "reason": "同一次认定不能同时给出“能完全辨认自己行为”与“仅能部分辨认自己行为”。这两项在逐条规则中原先是可以独立赋值的事实。",
+      "sources": [
+        {
+          "article": "civil:18",
+          "quote": "成年人为完全民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第18条"
+        },
+        {
+          "article": "civil:22",
+          "quote": "不能完全辨认自己行为的成年人为限制民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第22条"
+        }
+      ],
+      "basis": "民事行为能力专用模型 CivilCode.Capacity.classify 使用互斥的不能辨认、部分辨认和完全辨认三种状态。"
+    },
+    {
+      "a": "civil:18#2",
+      "b": "civil:21#2",
+      "guard": [
+        "not",
+        [
+          "and",
+          [
+            "f",
+            "civil:18|能完全辨认自己行为"
+          ],
+          [
+            "f",
+            "civil:capacity|不能辨认自己行为"
+          ]
+        ]
+      ],
+      "context": "同一自然人、同一行为时点和同一次辨认能力认定。事实不明时暂不合并。",
+      "reason": "同一次认定不能同时给出“能完全辨认自己行为”与“不能辨认自己行为”。这两项在逐条规则中原先是可以独立赋值的事实。",
+      "sources": [
+        {
+          "article": "civil:18",
+          "quote": "十六周岁以上的未成年人，以自己的劳动收入为主要生活来源的，视为完全民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第18条"
+        },
+        {
+          "article": "civil:21",
+          "quote": "八周岁以上的未成年人不能辨认自己行为的，适用前款规定",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第21条"
+        }
+      ],
+      "basis": "民事行为能力专用模型 CivilCode.Capacity.classify 使用互斥的不能辨认、部分辨认和完全辨认三种状态。"
+    },
+    {
+      "a": "civil:19#1",
+      "b": "civil:21#2",
+      "guard": [
+        "not",
+        [
+          "and",
+          [
+            "f",
+            "civil:19|能辨认自己行为"
+          ],
+          [
+            "f",
+            "civil:capacity|不能辨认自己行为"
+          ]
+        ]
+      ],
+      "context": "同一自然人、同一行为时点和同一次辨认能力认定。事实不明时暂不合并。",
+      "reason": "同一次认定不能同时给出“能辨认自己行为”与“不能辨认自己行为”。这两项在逐条规则中原先是可以独立赋值的事实。",
+      "sources": [
+        {
+          "article": "civil:19",
+          "quote": "八周岁以上的未成年人为限制民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第19条"
+        },
+        {
+          "article": "civil:21",
+          "quote": "八周岁以上的未成年人不能辨认自己行为的，适用前款规定",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第21条"
+        }
+      ],
+      "basis": "民事行为能力专用模型 CivilCode.Capacity.classify 使用互斥的不能辨认、部分辨认和完全辨认三种状态。"
+    },
+    {
+      "a": "civil:21#1",
+      "b": "civil:22#1",
+      "guard": [
+        "not",
+        [
+          "and",
+          [
+            "f",
+            "civil:capacity|不能辨认自己行为"
+          ],
+          [
+            "f",
+            "civil:capacity|仅能部分辨认自己行为"
+          ]
+        ]
+      ],
+      "context": "同一自然人、同一行为时点和同一次辨认能力认定。事实不明时暂不合并。",
+      "reason": "同一次认定不能同时给出“不能辨认自己行为”与“仅能部分辨认自己行为”。这两项在逐条规则中原先是可以独立赋值的事实。",
+      "sources": [
+        {
+          "article": "civil:21",
+          "quote": "不能辨认自己行为的成年人为无民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第21条"
+        },
+        {
+          "article": "civil:22",
+          "quote": "不能完全辨认自己行为的成年人为限制民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第22条"
+        }
+      ],
+      "basis": "民事行为能力专用模型 CivilCode.Capacity.classify 使用互斥的不能辨认、部分辨认和完全辨认三种状态。"
+    },
+    {
+      "a": "civil:18#2",
+      "b": "civil:19#1",
+      "guard": [
+        "or",
+        [
+          "not",
+          [
+            "and",
+            [
+              "and",
+              [
+                "and",
+                [
+                  "cmp",
+                  "civil:capacity|年龄",
+                  "ge",
+                  16
+                ],
+                [
+                  "cmp",
+                  "civil:capacity|年龄",
+                  "lt",
+                  18
+                ]
+              ],
+              [
+                "f",
+                "civil:18|以自己的劳动收入为主要生活来源"
+              ]
+            ],
+            [
+              "f",
+              "civil:18|能完全辨认自己行为"
+            ]
+          ]
+        ],
+        [
+          "f",
+          "civil:19|依法视为完全民事行为能力人"
+        ]
+      ],
+      "context": "同一自然人、同一行为时点和同一次辨认能力认定。事实不明时暂不合并。",
+      "reason": "第18条第2款在其要件满足时赋予视为完全行为能力的身份。把这一身份回填同一行为人的第19条排除条件，该条限制能力的普通分支就不会同时命中。",
+      "sources": [
+        {
+          "article": "civil:18",
+          "quote": "十六周岁以上的未成年人，以自己的劳动收入为主要生活来源的，视为完全民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第18条"
+        },
+        {
+          "article": "civil:19",
+          "quote": "八周岁以上的未成年人为限制民事行为能力人",
+          "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+          "title": "民法典第19条"
+        }
+      ],
+      "basis": "民事行为能力专用模型 CivilCode.Capacity.classify 使用互斥的不能辨认、部分辨认和完全辨认三种状态。"
+    },
+    {
+      "a": "cit:2#1",
+      "b": "cit:2#2",
+      "guard": [
+        "not",
+        [
+          "and",
+          [
+            "f",
+            "cit:2|依法在中国境内成立"
+          ],
+          [
+            "f",
+            "cit:2|依外国或地区法律成立"
+          ]
+        ]
+      ],
+      "context": "同一纳税主体、同一认定期间、同一设立事件，且已查明唯一的设立准据法。多重设立、迁册、主体承继或事实不清的情形留待另审。",
+      "reason": "同一次设立已经认定仅依据一地法律时，两种设立身份互斥。境外设立者的居民归属还取决于实际管理机构；原条件已对该事实使用正反两个分支。",
+      "sources": [
+        {
+          "article": "cit:2",
+          "quote": "依法在中国境内成立",
+          "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193018/content.html",
+          "title": "企业所得税法第2条"
+        },
+        {
+          "article": "cit:2",
+          "quote": "依照外国（地区）法律成立且实际管理机构不在中国境内",
+          "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193018/content.html",
+          "title": "企业所得税法第2条"
+        }
+      ],
+      "basis": "企业所得税法实施条例第3条分别说明境内依法成立与依外国（地区）法律成立的主体范围。",
+      "basisUrl": "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5194417/content.html"
+    }
+  ]
+}

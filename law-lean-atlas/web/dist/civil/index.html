@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>律览 · 民法典研究台</title>
+    <meta
+      name="description"
+      content="浏览民法典全文，探索法条之间的引用，并逐条运行适用条件。"
+    />
+    <meta name="theme-color" content="#202f55" />
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="graph.css" />
+    <link rel="stylesheet" href="evaluator.css" />
+  <link rel="stylesheet" href="./atlas-nav.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到内容</a>
+    <nav class="atlas-tools-nav" aria-label="四法研究工具">
+      <div class="atlas-tools-inner">
+        <a class="atlas-tools-home" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m6 17 5-10 8 7-13 3"/><circle cx="6" cy="17" r="2.4" fill="#182a45"/><circle cx="11" cy="7" r="2.4" fill="#182a45"/><circle cx="19" cy="14" r="2.4" fill="#182a45"/></svg>返回四法关系图</a>
+        <a href="../compare/">法条比对</a>
+        <a href="../tax/#calc/pit">税法测算工作台</a>
+      </div>
+    </nav>
+    <header class="site-head">
+      <div class="head-inner">
+        <a class="brand" href="#atlas/1176" aria-label="律览首页"
+          ><img src="mark.svg" width="38" height="38" alt="" /><strong
+            >律览</strong
+          ><span class="brand-divider"></span
+          ><span class="brand-sub">民法典研究台</span></a
+        >
+        <nav class="primary-nav" aria-label="主导航">
+          <button data-view="atlas">关联图谱</button
+          ><button data-view="library">法典目录</button
+          ><button data-view="saved">我的收藏</button>
+        </nav>
+        <button class="top-search" id="search-open">
+          <i data-icon="search"></i><span>检索条文或关键词</span><kbd>⌘ K</kbd>
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div id="app" aria-live="off">
+        <div class="loading">正在载入法典…</div>
+      </div>
+    </main>
+    <footer class="site-foot">
+      <span><i data-icon="book"></i> 中华人民共和国民法典</span
+      ><span>2021 年 1 月 1 日施行</span>
+    </footer>
+    <dialog
+      id="search-dialog"
+      class="search-dialog"
+      aria-labelledby="search-title"
+    >
+      <div class="dialog-top">
+        <h2 id="search-title">检索法典</h2>
+        <button class="icon-btn" data-close aria-label="关闭检索">
+          <i data-icon="close"></i>
+        </button>
+      </div>
+      <div class="dialog-search">
+        <i data-icon="search"></i
+        ><input
+          id="search-input"
+          type="search"
+          placeholder="输入条号、主题或正文关键词"
+          autocomplete="off"
+          aria-label="检索条文"
+        />
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </dialog>
+    <dialog
+      id="analysis-dialog"
+      class="analysis-dialog"
+      aria-labelledby="analysis-title"
+    >
+      <div class="dialog-top">
+        <div>
+          <div id="analysis-source" class="tiny-label"></div>
+          <h2 id="analysis-title">规则分析</h2>
+        </div>
+        <button class="icon-btn" data-close aria-label="关闭规则分析">
+          <i data-icon="close"></i>
+        </button>
+      </div>
+      <div id="analysis-body"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

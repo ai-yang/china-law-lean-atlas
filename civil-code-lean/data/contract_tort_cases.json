@@ -1,0 +1,335 @@
+[
+  {
+    "description": "卖方在有效要约中明示不可撤销，即使对方尚未备货也不能撤销",
+    "article": 476,
+    "index": 0,
+    "asserted": [
+      "要约有效",
+      "以承诺期限等形式明示不可撤销"
+    ],
+    "denied": [
+      "已为履行作合理准备"
+    ],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "要约人可以撤销要约"
+  },
+  {
+    "description": "同案触发不可撤销的特别分支",
+    "article": 476,
+    "index": 1,
+    "asserted": [
+      "要约有效",
+      "以承诺期限等形式明示不可撤销"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "要约不可撤销"
+  },
+  {
+    "description": "补充无果、质量不明，强制性标准缺位，有推荐性国标",
+    "article": 511,
+    "index": 1,
+    "asserted": [
+      "依510条仍不能确定",
+      "质量不明",
+      "有推荐性国标"
+    ],
+    "denied": [
+      "有强制性国标"
+    ],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "按推荐性国家标准履行"
+  },
+  {
+    "description": "尚不清楚有无强制性国标，需要补证",
+    "article": 511,
+    "index": 1,
+    "asserted": [
+      "依510条仍不能确定",
+      "质量不明",
+      "有推荐性国标"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "unknown",
+    "expectedEffect": "按推荐性国家标准履行"
+  },
+  {
+    "description": "所转让债权的从权利专属于原债权人",
+    "article": 547,
+    "index": 0,
+    "asserted": [
+      "债权转让",
+      "从权利专属债权人"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "受让人取得有关从权利"
+  },
+  {
+    "description": "债权人表示免除，但债务人在合理期内拒绝，且无其他消灭事由",
+    "article": 557,
+    "index": 0,
+    "asserted": [
+      "债权人免除债务",
+      "债务人在合理期内拒绝"
+    ],
+    "denied": [
+      "债务履行",
+      "债务抵销",
+      "依法提存",
+      "债权债务混同",
+      "法定或约定其他终止事由"
+    ],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "对应债权债务终止"
+  },
+  {
+    "description": "债务人未在合理期内拒绝免除",
+    "article": 557,
+    "index": 0,
+    "asserted": [
+      "债权人免除债务"
+    ],
+    "denied": [
+      "债务人在合理期内拒绝"
+    ],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "对应债权债务终止"
+  },
+  {
+    "description": "迟延之后才发生不可抗力",
+    "article": 590,
+    "index": 0,
+    "asserted": [
+      "不可抗力致不能履行",
+      "迟延履行后发生不可抗力"
+    ],
+    "denied": [
+      "法律另有规定"
+    ],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "按不可抗力影响部分或全部免责"
+  },
+  {
+    "description": "出售书画原件，另约知识产权转让",
+    "article": 600,
+    "index": 0,
+    "asserted": [
+      "出卖具有知识产权的标的物",
+      "另约知识产权归属"
+    ],
+    "denied": [
+      "法律另定知识产权归属"
+    ],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "标的物知识产权不属于买受人"
+  },
+  {
+    "description": "第三人的权利已有确证，卖方提供了适当担保",
+    "article": 614,
+    "index": 0,
+    "asserted": [
+      "买受人有确切证据证明第三人享有权利",
+      "出卖人提供适当担保"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "可中止支付相应价款"
+  },
+  {
+    "description": "检验期内怠于通知但卖方早已知晓质量问题",
+    "article": 621,
+    "index": 1,
+    "asserted": [
+      "约定检验期限",
+      "买受人怠于通知",
+      "卖方知道或应知不符约定"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "视为数量或质量符合约定"
+  },
+  {
+    "description": "多交的十台设备被买受人拒收",
+    "article": 629,
+    "index": 2,
+    "asserted": [
+      "买受人拒收多交部分"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "及时通知出卖人"
+  },
+  {
+    "description": "同一笔债务有两位保证人，未定份额",
+    "article": 699,
+    "index": 1,
+    "asserted": [],
+    "denied": [
+      "约定保证份额"
+    ],
+    "quantities": [
+      [
+        "同一债务的保证人数",
+        2
+      ]
+    ],
+    "expected": "yes",
+    "expectedEffect": "债权人可请求任一保证人在其保证范围内担责"
+  },
+  {
+    "description": "仅一位保证人，数量未达二",
+    "article": 699,
+    "index": 1,
+    "asserted": [],
+    "denied": [
+      "约定保证份额"
+    ],
+    "quantities": [
+      [
+        "同一债务的保证人数",
+        1
+      ]
+    ],
+    "expected": "no",
+    "expectedEffect": "债权人可请求任一保证人在其保证范围内担责"
+  },
+  {
+    "description": "融资交易没有真实租赁物，双方虚构设备",
+    "article": 737,
+    "index": 0,
+    "asserted": [
+      "以虚构租赁物订立融资租赁合同"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "融资租赁合同无效"
+  },
+  {
+    "description": "法律推定有过错，行为人反证无过错已经得到认定",
+    "article": 1165,
+    "index": 1,
+    "asserted": [
+      "侵害民事权益造成损害",
+      "法律推定行为人有过错",
+      "行为人证明没有过错"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "行为人承担侵权责任"
+  },
+  {
+    "description": "法律推定有过错，法院已认定反证未能成立",
+    "article": 1165,
+    "index": 1,
+    "asserted": [
+      "侵害民事权益造成损害",
+      "法律推定行为人有过错"
+    ],
+    "denied": [
+      "行为人证明没有过错"
+    ],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "行为人承担侵权责任"
+  },
+  {
+    "description": "法律推定有过错，尚未查明反证提交与认定情况",
+    "article": 1165,
+    "index": 1,
+    "asserted": [
+      "侵害民事权益造成损害",
+      "法律推定行为人有过错"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "unknown",
+    "expectedEffect": "行为人承担侵权责任"
+  },
+  {
+    "description": "患者情况紧急、双方意见均无法取得，但负责人已经批准",
+    "article": 1219,
+    "index": 1,
+    "asserted": [
+      "需手术特殊检查或特殊治疗",
+      "能够且适宜向患者说明",
+      "抢救垂危患者等紧急情形",
+      "不能取得患者或近亲属意见",
+      "医疗机构负责人或授权负责人已批准"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "及时具体说明风险及替代方案等，取得患者明确同意"
+  },
+  {
+    "description": "紧急救治获得授权负责人批准，且无法取得意见",
+    "article": 1220,
+    "index": 0,
+    "asserted": [
+      "抢救垂危患者等紧急情形",
+      "不能取得患者或近亲属意见",
+      "医疗机构负责人或授权负责人已批准"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "可立即实施相应医疗措施"
+  },
+  {
+    "description": "诊疗中受损，机构遗失病历，即使其他情形未查明也推定过错",
+    "article": 1222,
+    "index": 0,
+    "asserted": [
+      "患者在诊疗中受损",
+      "遗失病历资料"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "推定医疗机构有过错"
+  },
+  {
+    "description": "道路开挖致害，施工方证明设了标志但没能证明已采取安全措施",
+    "article": 1258,
+    "index": 0,
+    "asserted": [
+      "公共场所或道路挖掘修缮安装地下设施等致害",
+      "施工人证明已设明显标志"
+    ],
+    "denied": [
+      "施工人证明已采取安全措施"
+    ],
+    "quantities": [],
+    "expected": "yes",
+    "expectedEffect": "施工人承担侵权责任"
+  },
+  {
+    "description": "同一工地能证明既设标志又采取安全措施",
+    "article": 1258,
+    "index": 0,
+    "asserted": [
+      "公共场所或道路挖掘修缮安装地下设施等致害",
+      "施工人证明已设明显标志",
+      "施工人证明已采取安全措施"
+    ],
+    "denied": [],
+    "quantities": [],
+    "expected": "no",
+    "expectedEffect": "施工人承担侵权责任"
+  }
+]

@@ -1,0 +1,16 @@
+name = "lawrelations"
+version = "1.0.0"
+defaultTargets = ["compare-laws"]
+
+[[lean_lib]]
+name = "Relations"
+
+[[lean_lib]]
+name = "Soundness"
+
+[[lean_lib]]
+name = "IndexCheck"
+
+[[lean_exe]]
+name = "compare-laws"
+root = "Main"

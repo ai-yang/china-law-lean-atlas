@@ -1,0 +1,21 @@
+{
+  "title": "中华人民共和国增值税法",
+  "publisher": "国家税务总局政策法规库",
+  "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5237365/content.html",
+  "raw": "raw/vat-law.html",
+  "sha256": "4015e7a4bff3703a8a21095fffd92d5454931b97f00ff33855e52cd1bc54478f",
+  "retrieved": "2026-11-26",
+  "adopted": "2024-12-25",
+  "effective": "2026-01-01",
+  "status": "全文有效",
+  "articles": 38,
+  "chapters": 6,
+  "companion_regulation": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1791",
+  "cross_check": {
+    "publisher": "财政部云南监管局（来源：中国人大网）",
+    "url": "https://yn.mof.gov.cn/caizhengjiancha/202504/t20250415_3962046.htm",
+    "raw": "raw/vat-mof.html",
+    "sha256": "cecb58db3c266438a2c7639aaed7d2a79d9b28eaff974b9a8b5e547719b29197",
+    "method": "按条比较编章和全文，仅忽略排印空白"
+  }
+}

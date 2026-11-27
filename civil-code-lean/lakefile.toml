@@ -1,0 +1,13 @@
+name = "CivilCodeStudy"
+version = "0.1.0"
+defaultTargets = ["CivilCode", "civil-audit"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "CivilCode"
+
+[[lean_exe]]
+name = "civil-audit"
+root = "Main"

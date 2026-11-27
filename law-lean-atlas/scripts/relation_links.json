@@ -1,0 +1,797 @@
+{
+  "shared": [
+    {
+      "scope": "civil:capacity",
+      "context": "同一自然人在同一行为时点的年龄和辨认能力",
+      "articles": [
+        "civil:17",
+        "civil:18",
+        "civil:19",
+        "civil:20",
+        "civil:21",
+        "civil:22",
+        "civil:24"
+      ],
+      "facts": [
+        "年龄",
+        "不能辨认自己行为",
+        "仅能部分辨认自己行为"
+      ]
+    },
+    {
+      "scope": "civil:benefit",
+      "context": "同一自然人实施同一行为所获利益",
+      "articles": [
+        "civil:19",
+        "civil:22",
+        "civil:145"
+      ],
+      "facts": [
+        "纯获利益"
+      ]
+    },
+    {
+      "scope": "civil:missing",
+      "context": "同一下落不明事件与同一计时起点，截至同一时点",
+      "articles": [
+        "civil:40",
+        "civil:46"
+      ],
+      "facts": [
+        "下落不明年数"
+      ]
+    },
+    {
+      "scope": "civil:activity",
+      "context": "同一当事人的同一项民事活动",
+      "articles": [
+        "civil:5",
+        "civil:6",
+        "civil:7",
+        "civil:8",
+        "civil:9"
+      ],
+      "facts": [
+        "民事主体从事民事活动"
+      ]
+    },
+    {
+      "scope": "civil:property",
+      "context": "同一不动产物权的同一项变动",
+      "articles": [
+        "civil:208",
+        "civil:209",
+        "civil:214"
+      ],
+      "facts": [
+        "不动产物权的设立、变更、转让和消灭"
+      ]
+    },
+    {
+      "scope": "civil:coowner",
+      "context": "同一共有物与同一共有关系",
+      "articles": [
+        "civil:298",
+        "civil:299",
+        "civil:301",
+        "civil:302",
+        "civil:303",
+        "civil:305",
+        "civil:307"
+      ],
+      "facts": [
+        "按份共有",
+        "共同共有"
+      ]
+    },
+    {
+      "scope": "civil:bond",
+      "context": "同一债权债务关系的参与人",
+      "articles": [
+        "civil:517",
+        "civil:518"
+      ],
+      "facts": [
+        "债权人数",
+        "债务人数"
+      ]
+    },
+    {
+      "scope": "civil:breach",
+      "context": "同一当事人对同一合同义务的履行",
+      "articles": [
+        "civil:577",
+        "civil:581",
+        "civil:582",
+        "civil:583",
+        "civil:584"
+      ],
+      "facts": [
+        "履行不符合约定",
+        "未履行合同义务"
+      ]
+    },
+    {
+      "scope": "civil:depositGoods",
+      "context": "同一合同标的物的提存状态",
+      "articles": [
+        "civil:572",
+        "civil:573",
+        "civil:574"
+      ],
+      "facts": [
+        "标的物已提存"
+      ]
+    },
+    {
+      "scope": "civil:guarantee",
+      "context": "同一保证合同与同一项主债务",
+      "articles": [
+        "civil:687",
+        "civil:688",
+        "civil:693",
+        "civil:694",
+        "civil:698"
+      ],
+      "facts": [
+        "一般保证",
+        "连带责任保证"
+      ]
+    },
+    {
+      "scope": "civil:lease",
+      "context": "同一租赁合同",
+      "articles": [
+        "civil:705",
+        "civil:733",
+        "civil:734"
+      ],
+      "facts": [
+        "租赁期限届满"
+      ]
+    },
+    {
+      "scope": "civil:education",
+      "context": "同一学生在同一教育机构的同一起伤害事件",
+      "articles": [
+        "civil:1199",
+        "civil:1200",
+        "civil:1201"
+      ],
+      "facts": [
+        "教育机构学习生活期间",
+        "外部第三人致人身损害"
+      ]
+    },
+    {
+      "scope": "civil:animal",
+      "context": "同一动物、管理人和同一次损害",
+      "articles": [
+        "civil:1245",
+        "civil:1246",
+        "civil:1247"
+      ],
+      "facts": [
+        "饲养动物致害",
+        "属于禁止饲养的危险动物",
+        "违反管理规定未采取动物安全措施"
+      ]
+    },
+    {
+      "scope": "civil:inherit",
+      "context": "同一被继承人的继承开始时点",
+      "articles": [
+        "civil:230",
+        "civil:1123",
+        "civil:1124",
+        "civil:1145",
+        "civil:1150"
+      ],
+      "facts": [
+        "继承开始"
+      ]
+    },
+    {
+      "scope": "civil:marriage",
+      "context": "同一对当事人在同一结婚登记时点的相关事实",
+      "articles": [
+        "civil:1047",
+        "civil:1048",
+        "civil:1049",
+        "civil:1051"
+      ],
+      "facts": [
+        "男方周岁",
+        "女方周岁",
+        "三代以内旁系血亲",
+        "直系血亲",
+        "重婚"
+      ]
+    },
+    {
+      "scope": "civil:wrong",
+      "context": "同一次损害与同组分别加害人",
+      "articles": [
+        "civil:1171",
+        "civil:1172"
+      ],
+      "facts": [
+        "分别侵权人数",
+        "造成同一损害"
+      ]
+    },
+    {
+      "scope": "pit:taxpayer",
+      "context": "同一自然人、同一笔所得和同一纳税期间",
+      "articles": [
+        "pit:2",
+        "pit:3",
+        "pit:6",
+        "pit:7",
+        "pit:10",
+        "pit:11",
+        "pit:12",
+        "pit:13"
+      ],
+      "facts": [
+        "非居民个人",
+        "居民个人",
+        "财产转让所得",
+        "财产租赁所得",
+        "经营所得",
+        "有扣缴义务人",
+        "利息股息红利所得",
+        "偶然所得",
+        "综合所得",
+        "稿酬所得",
+        "特许权使用费所得",
+        "工资薪金所得",
+        "劳务报酬所得",
+        "扣缴义务人未扣税",
+        "境内两处以上工资薪金",
+        "因移居境外注销中国户籍",
+        "取得应税所得",
+        "取得境外所得"
+      ]
+    },
+    {
+      "scope": "vat:sale",
+      "context": "同一纳税人、交易和计税期间",
+      "articles": [
+        "vat:3",
+        "vat:4",
+        "vat:5",
+        "vat:8",
+        "vat:9",
+        "vat:10",
+        "vat:11",
+        "vat:14",
+        "vat:16",
+        "vat:23",
+        "vat:27",
+        "vat:28",
+        "vat:29",
+        "vat:30",
+        "vat:31",
+        "vat:32",
+        "vat:33"
+      ],
+      "facts": [
+        "进口货物",
+        "小规模纳税人",
+        "销售货物",
+        "销售服务或无形资产",
+        "适用简易计税方法",
+        "转让自然资源使用权",
+        "负有扣缴义务",
+        "计税期间为十日或十五日",
+        "纳税人发生应税交易",
+        "发生应税交易",
+        "单位",
+        "出口货物",
+        "个人含个体工商户"
+      ]
+    },
+    {
+      "scope": "cit:taxpayer",
+      "context": "同一企业、所得、机构场所及纳税年度",
+      "articles": [
+        "cit:2",
+        "cit:3",
+        "cit:4",
+        "cit:19",
+        "cit:23",
+        "cit:24",
+        "cit:26",
+        "cit:27",
+        "cit:28",
+        "cit:37",
+        "cit:38",
+        "cit:41",
+        "cit:42",
+        "cit:50",
+        "cit:51",
+        "cit:57"
+      ],
+      "facts": [
+        "非居民企业",
+        "属于第三条第三款所得",
+        "居民企业",
+        "在境内设立机构场所",
+        "所得与境内机构场所有实际联系",
+        "国家需要重点扶持的高新技术企业",
+        "取得境内来源所得",
+        "企业与关联方业务往来"
+      ]
+    },
+    {
+      "scope": "shared:organisation",
+      "context": "同一主体在同一时点登记的组织形式，按第102条和企业所得税法第1条逐项对照",
+      "articles": [
+        "civil:102",
+        "cit:1"
+      ],
+      "facts": [
+        "个人独资企业",
+        "合伙企业"
+      ]
+    },
+    {
+      "scope": "shared:business",
+      "context": "同一依法登记的经营者在同一交易时点的身份，按民法典第54条和增值税法第5条对照",
+      "articles": [
+        "civil:54",
+        "vat:5"
+      ],
+      "facts": [
+        "个体工商户"
+      ]
+    }
+  ],
+  "bridges": [
+    {
+      "source": "civil:18#2",
+      "target": "civil:19#1",
+      "mode": "exception",
+      "label": "视为完全能力的例外",
+      "sourceQuote": "视为完全民事行为能力人",
+      "targetQuote": "八周岁以上的未成年人为限制民事行为能力人",
+      "reason": "来源规则判明的视为完全能力身份，对应目标规则中被否定的例外事实。",
+      "guard": "限同一行为人和同一时点；辨认能力等相关事实应结合第21、22条判断。",
+      "targetFact": "依法视为完全民事行为能力人"
+    },
+    {
+      "source": "civil:19#1",
+      "target": "civil:145#1",
+      "mode": "input",
+      "label": "能力认定进入行为效力审查",
+      "sourceQuote": "为限制民事行为能力人",
+      "targetQuote": "限制民事行为能力人实施的",
+      "reason": "目标规则还要审查具体行为是否纯获利益、是否相适应或是否获代理人同意、追认。",
+      "guard": "同一行为人实施的同一行为；只评价民事行为能力要件。",
+      "targetFact": "限制民事行为能力人"
+    },
+    {
+      "source": "civil:626#2",
+      "target": "civil:510#1",
+      "mode": "sequence",
+      "label": "价款约定欠缺时先行补充",
+      "sourceQuote": "对价款的数额和支付方式没有约定或者约定不明确的",
+      "targetQuote": "可以协议补充",
+      "reason": "买卖合同的价款或支付方式欠缺时进入一般合同补缺次序。",
+      "guard": "先确认买卖合同已生效、待补充的是同一条款。"
+    },
+    {
+      "source": "civil:510#2",
+      "target": "civil:511#5",
+      "mode": "sequence",
+      "label": "补充解释仍未确定价款",
+      "sourceQuote": "按照合同相关条款或者交易习惯确定",
+      "targetQuote": "按照订立合同时履行地的市场价格履行",
+      "reason": "补充协议未成后须先检查合同相关条款和交易习惯，仍无法确定才转入市场价分支。",
+      "guard": "同一合同和价格项目，已排除应当执行的政府定价及政府指导价。"
+    },
+    {
+      "source": "civil:626#2",
+      "target": "civil:511#5",
+      "mode": "sequence",
+      "label": "价款的后备确定方法",
+      "sourceQuote": "第五百一十一条第二项和第五项",
+      "targetQuote": "按照订立合同时履行地的市场价格履行",
+      "reason": "前条仍不能补缺的，价款适用第511条第二项。",
+      "guard": "同一买卖合同的价款未定且无法依第510条补足；此分支还需排除依法适用政府定价或指导价。"
+    },
+    {
+      "source": "pit:1#1",
+      "target": "pit:2#2",
+      "mode": "input",
+      "label": "居民身份进入年度综合所得规则",
+      "sourceQuote": "为居民个人",
+      "targetQuote": "居民个人取得前款第一项至第四项所得",
+      "reason": "核定居民身份可满足目标的一项前提；目标仍需要确认所得项目。",
+      "guard": "同一自然人与同一纳税年度。",
+      "targetFact": "居民个人"
+    },
+    {
+      "source": "pit:1#2",
+      "target": "pit:2#3",
+      "mode": "input",
+      "label": "非居民身份进入分项规则",
+      "sourceQuote": "为非居民个人",
+      "targetQuote": "非居民个人取得前款第一项至第四项所得",
+      "reason": "核定非居民身份可满足目标的一项前提；目标仍需要确认所得项目。",
+      "guard": "同一自然人与同一纳税年度。",
+      "targetFact": "非居民个人"
+    },
+    {
+      "source": "vat:4#2",
+      "target": "vat:3#1",
+      "mode": "input",
+      "label": "不动产所在地认定交易在境内",
+      "sourceQuote": "不动产、自然资源所在地在境内",
+      "targetQuote": "在中华人民共和国境内",
+      "reason": "按不动产等所在地确认的境内交易，对应纳税人范围中的境内交易分支。",
+      "guard": "同一笔交易；另审交易主体、不征税及免减税规定。",
+      "targetFact": "境内发生应税交易"
+    },
+    {
+      "source": "vat:9#1",
+      "target": "vat:23#1",
+      "mode": "input",
+      "label": "小规模身份进入起征点规则",
+      "sourceQuote": "本法所称小规模纳税人",
+      "targetQuote": "小规模纳税人发生应税交易",
+      "reason": "小规模身份仅提供一个事实，尚需实际发生应税交易并比较相应计税期间起征点。",
+      "guard": "同一纳税人与有效所属期，并已核对登记状态和适用标准。",
+      "targetFact": "小规模纳税人"
+    },
+    {
+      "source": "cit:2#1",
+      "target": "cit:3#1",
+      "mode": "input",
+      "label": "居民企业身份进入所得范围判断",
+      "sourceQuote": "本法所称居民企业",
+      "targetQuote": "居民企业应当就其来源于",
+      "reason": "居民企业身份可用于境内外所得纳税范围判断，还须查明该笔所得。",
+      "guard": "同一企业和同一纳税年度，企业所得税法适用于该主体。",
+      "targetFact": "居民企业"
+    },
+    {
+      "source": "cit:3#4",
+      "target": "cit:4#2",
+      "mode": "input",
+      "label": "特定非居民所得进入税率规则",
+      "sourceQuote": "应当就其来源于中国境内的所得缴纳企业所得税",
+      "targetQuote": "非居民企业取得本法第三条第三款规定的所得",
+      "reason": "目标规则引用来源规则划定的所得类别，还要求非居民企业身份。",
+      "guard": "同一笔所得；应纳税额另核优惠与税收协定。",
+      "targetFact": "属于第三条第三款所得"
+    },
+    {
+      "source": "cit:3#4",
+      "target": "cit:37#1",
+      "mode": "input",
+      "label": "特定非居民所得进入源泉扣缴",
+      "sourceQuote": "应当就其来源于中国境内的所得缴纳企业所得税",
+      "targetQuote": "对非居民企业取得本法第三条第三款规定的所得",
+      "reason": "第三条第三款所涉所得进入源泉扣缴规则。",
+      "guard": "同一企业和所得；扣缴的实际发生时间另查支付或到期应支付事实。",
+      "targetFact": "属于第三条第三款所得"
+    },
+    {
+      "source": "civil:54#1",
+      "target": "vat:5#2",
+      "mode": "input",
+      "label": "个体工商户身份进入视同交易审查",
+      "sourceQuote": "经依法登记，为个体工商户",
+      "targetQuote": "单位和个体工商户无偿转让货物",
+      "reason": "依法取得的个体工商户身份满足目标主体选项之一，目标另需发生无偿转让货物的事实。",
+      "guard": "对照主体是同一依法登记的经营者，登记在该交易时点有效，并以该经营者为转让方。",
+      "targetFact": "个体工商户"
+    },
+    {
+      "source": "cit:1#2",
+      "target": "civil:102#2",
+      "mode": "scope",
+      "label": "组织形式与税法适用范围",
+      "sourceQuote": "个人独资企业、合伙企业不适用本法",
+      "targetQuote": "非法人组织包括个人独资企业、合伙企业",
+      "reason": "相同组织形式在企业所得税法下被排除，在民法典中列为非法人组织。两个条文分别评价征税主体和组织资格。",
+      "guard": "须确保比较同一组织及登记时点；不由此推断成员的所得税额。"
+    },
+    {
+      "source": "civil:703#1",
+      "target": "pit:2#1",
+      "mode": "input",
+      "label": "租赁性质与个人所得项目",
+      "sourceQuote": "承租人支付租金",
+      "targetQuote": "财产租赁所得",
+      "reason": "合同定性结合实际取得租金的补充事实，可以向所得分类规则提供财产租赁所得这一项。应纳税额仍需其他条文。",
+      "guard": "已确认出租人为取得这笔租金的个人，出租标的是其财产，款项已实际取得且确实对应本项租赁。",
+      "targetFact": "财产租赁所得"
+    },
+    {
+      "source": "vat:6#1",
+      "target": "pit:2#1",
+      "mode": "scope",
+      "label": "工资服务与工资所得的不同课税对象",
+      "sourceQuote": "员工为受雇单位或者雇主提供取得工资、薪金的服务",
+      "targetQuote": "工资、薪金所得",
+      "reason": "同一受雇服务可在增值税内被排除，同时所得税仍可评价雇员取得的工资。",
+      "guard": "仅取来源规则中受雇服务这一分支，确认同一雇员、同一雇主与相应工资。"
+    },
+    {
+      "source": "pit:7#1",
+      "target": "cit:23#1",
+      "mode": "scope",
+      "label": "境外所得税抵免的纳税主体",
+      "sourceQuote": "居民个人从中国境外取得的所得",
+      "targetQuote": "企业取得的下列所得已在境外缴纳的所得税税额",
+      "reason": "两条分别规定居民个人与适格企业的境外所得税额抵免；限额需按各自税种计算。",
+      "guard": "分别确定纳税主体、所得来源及对应已缴税款。两个抵免额不能因名称相似自动通用。"
+    },
+    {
+      "source": "vat:15#1",
+      "target": "cit:37#1",
+      "mode": "scope",
+      "label": "同一跨境付款的两个扣缴判断",
+      "sourceQuote": "以购买方为扣缴义务人",
+      "targetQuote": "以支付人为扣缴义务人",
+      "reason": "同笔交易可能同时出现购买方和支付人。两个税种的地域联系、所得类型和例外应分别核验。",
+      "guard": "核对交易在境内、境内代理人申报情况、非居民企业身份及第三条第三款规定的所得。"
+    },
+    {
+      "source": "civil:54#1",
+      "target": "vat:3#1",
+      "mode": "input",
+      "label": "个体工商户纳入个人主体范围",
+      "sourceQuote": "经依法登记，为个体工商户",
+      "targetQuote": "单位和个人（包括个体工商户）",
+      "reason": "来源规则确认的身份满足本法“个人”选项，还需发生境内应税交易或进口货物。",
+      "guard": "同一经营主体和交易时点。",
+      "targetFact": "个人含个体工商户"
+    },
+    {
+      "source": "civil:243#3",
+      "target": "vat:6#1",
+      "mode": "input",
+      "label": "已取得的法定征收补偿",
+      "sourceQuote": "应当依法给予征收补偿",
+      "targetQuote": "依照法律规定被征收、征用而取得补偿",
+      "reason": "征收补偿义务与实际取得补偿分属不同阶段；在核对款项确已依法支付后，识别该项补偿的不征税性质。",
+      "guard": "已核实同一不动产被依法征收，受领人已实际取得对应的法定征收补偿。",
+      "targetFact": "依法被征收征用取得补偿"
+    },
+    {
+      "source": "civil:106#1",
+      "target": "civil:107#1",
+      "mode": "input",
+      "label": "非法人组织解散后进入清算",
+      "sourceQuote": "非法人组织解散",
+      "targetQuote": "应当依法进行清算",
+      "reason": "解散身份触发该组织依法清算的义务。",
+      "guard": "同一非法人组织和同一次解散。",
+      "targetFact": "非法人组织解散"
+    },
+    {
+      "source": "civil:69#1",
+      "target": "civil:70#1",
+      "mode": "input",
+      "label": "法人解散进入清算判断",
+      "sourceQuote": "法人解散",
+      "targetQuote": "除合并或者分立的情形外",
+      "reason": "解散为目标规则提供第一项前提；目标另审合并、分立例外。",
+      "guard": "同一法人和同一次解散。",
+      "targetFact": "法人解散"
+    },
+    {
+      "source": "civil:69#1",
+      "target": "civil:68#1",
+      "mode": "input",
+      "label": "解散与法人终止",
+      "sourceQuote": "法人解散",
+      "targetQuote": "依法完成清算、注销登记",
+      "reason": "解散为终止规则列出的原因之一，仍须审查清算、注销及其他法定条件。",
+      "guard": "同一法人，该次解散涉及的清算及注销程序应分别核实。",
+      "targetFact": "法人解散"
+    },
+    {
+      "source": "civil:144#1",
+      "target": "civil:155#1",
+      "mode": "input",
+      "label": "无行为能力人亲自实施的无效后果",
+      "sourceQuote": "无民事行为能力人实施的民事法律行为无效",
+      "targetQuote": "自始没有法律约束力",
+      "reason": "来源规则认定无效后，可将无效状态交予第155条以判断约束力。",
+      "guard": "同一项民事法律行为，来源规则中的构成要件和例外均已核对。",
+      "targetFact": "民事法律行为无效"
+    },
+    {
+      "source": "civil:153#1",
+      "target": "civil:155#1",
+      "mode": "input",
+      "label": "违反强制性规定的无效后果",
+      "sourceQuote": "违反法律、行政法规的强制性规定的民事法律行为无效",
+      "targetQuote": "自始没有法律约束力",
+      "reason": "来源规则认定无效后，可将无效状态交予第155条以判断约束力。",
+      "guard": "同一项民事法律行为，来源规则中的构成要件和例外均已核对。",
+      "targetFact": "民事法律行为无效"
+    },
+    {
+      "source": "civil:153#2",
+      "target": "civil:155#1",
+      "mode": "input",
+      "label": "违背公序良俗的无效后果",
+      "sourceQuote": "违背公序良俗的民事法律行为无效",
+      "targetQuote": "自始没有法律约束力",
+      "reason": "来源规则认定无效后，可将无效状态交予第155条以判断约束力。",
+      "guard": "同一项民事法律行为，来源规则中的构成要件和例外均已核对。",
+      "targetFact": "民事法律行为无效"
+    },
+    {
+      "source": "civil:154#1",
+      "target": "civil:155#1",
+      "mode": "input",
+      "label": "恶意串通损害他人的无效后果",
+      "sourceQuote": "损害他人合法权益的民事法律行为无效",
+      "targetQuote": "自始没有法律约束力",
+      "reason": "来源规则认定无效后，可将无效状态交予第155条以判断约束力。",
+      "guard": "同一项民事法律行为，来源规则中的构成要件和例外均已核对。",
+      "targetFact": "民事法律行为无效"
+    },
+    {
+      "source": "civil:737#1",
+      "target": "civil:760#1",
+      "mode": "input",
+      "label": "虚构租赁物与无效后财产归属",
+      "sourceQuote": "以虚构租赁物方式订立的融资租赁合同无效",
+      "targetQuote": "融资租赁合同无效",
+      "reason": "先识别融资租赁合同无效，目标还要求查明当事人对租赁物归属有无约定。",
+      "guard": "同一份融资租赁合同，须另外核实可处理的租赁物及归属约定。",
+      "targetFact": "融资租赁合同无效"
+    },
+    {
+      "source": "civil:1051#1",
+      "target": "civil:1054#1",
+      "mode": "input",
+      "label": "婚姻无效的法律效果",
+      "sourceQuote": "有下列情形之一的，婚姻无效",
+      "targetQuote": "无效的或者被撤销的婚姻自始没有法律约束力",
+      "reason": "无效认定可作为判定该婚姻自始无约束力的一项事实。",
+      "guard": "同一婚姻，并已核实相关认定和时间效力。",
+      "targetFact": "婚姻无效"
+    },
+    {
+      "source": "civil:1121#1",
+      "target": "civil:1123#1",
+      "mode": "input",
+      "label": "继承开始后的办理顺序",
+      "sourceQuote": "继承从被继承人死亡时开始",
+      "targetQuote": "继承开始后",
+      "reason": "继承开始是处理遗产的前提；是否适用法定继承还需核对遗嘱及遗赠扶养协议。",
+      "guard": "同一被继承人及其遗产，死亡时点已经认定。",
+      "targetFact": "继承开始"
+    }
+  ],
+  "outcomes": [
+    {
+      "rule": "civil:17#1",
+      "axis": "民事成年状态",
+      "value": "成年",
+      "context": "同一自然人同一时点",
+      "effectAnchor": "成年人"
+    },
+    {
+      "rule": "civil:17#2",
+      "axis": "民事成年状态",
+      "value": "未成年",
+      "context": "同一自然人同一时点",
+      "effectAnchor": "未成年人"
+    },
+    {
+      "rule": "civil:18#1",
+      "axis": "民事行为能力等级",
+      "value": "完全",
+      "context": "同一行为人同一行为时点",
+      "effectAnchor": "完全民事行为能力"
+    },
+    {
+      "rule": "civil:18#2",
+      "axis": "民事行为能力等级",
+      "value": "完全",
+      "context": "同一行为人同一行为时点",
+      "effectAnchor": "视为完全民事行为能力人"
+    },
+    {
+      "rule": "civil:19#1",
+      "axis": "民事行为能力等级",
+      "value": "限制",
+      "context": "同一行为人同一行为时点",
+      "effectAnchor": "限制民事行为能力人"
+    },
+    {
+      "rule": "civil:20#1",
+      "axis": "民事行为能力等级",
+      "value": "无",
+      "context": "同一行为人同一行为时点",
+      "effectAnchor": "无民事行为能力人"
+    },
+    {
+      "rule": "civil:21#1",
+      "axis": "民事行为能力等级",
+      "value": "无",
+      "context": "同一行为人同一行为时点",
+      "effectAnchor": "无民事行为能力人"
+    },
+    {
+      "rule": "civil:21#2",
+      "axis": "民事行为能力等级",
+      "value": "无",
+      "context": "同一行为人同一行为时点",
+      "effectAnchor": "无民事行为能力人"
+    },
+    {
+      "rule": "civil:22#1",
+      "axis": "民事行为能力等级",
+      "value": "限制",
+      "context": "同一行为人同一行为时点",
+      "effectAnchor": "限制民事行为能力人"
+    },
+    {
+      "rule": "pit:1#1",
+      "axis": "个人所得税居民身份",
+      "value": "居民",
+      "context": "同一自然人同一纳税年度",
+      "effectAnchor": "居民个人"
+    },
+    {
+      "rule": "pit:1#2",
+      "axis": "个人所得税居民身份",
+      "value": "非居民",
+      "context": "同一自然人同一纳税年度",
+      "effectAnchor": "非居民个人"
+    },
+    {
+      "rule": "cit:2#1",
+      "axis": "企业所得税居民身份",
+      "value": "居民",
+      "context": "同一企业同一纳税年度",
+      "effectAnchor": "属于居民企业"
+    },
+    {
+      "rule": "cit:2#2",
+      "axis": "企业所得税居民身份",
+      "value": "非居民",
+      "context": "同一企业同一纳税年度",
+      "effectAnchor": "属于非居民企业"
+    },
+    {
+      "rule": "cit:1#1",
+      "axis": "企业所得税主体范围",
+      "value": "适用",
+      "context": "同一组织同一纳税年度",
+      "effectAnchor": "依本法缴纳企业所得税"
+    },
+    {
+      "rule": "cit:1#2",
+      "axis": "企业所得税主体范围",
+      "value": "不适用",
+      "context": "同一组织同一纳税年度",
+      "effectAnchor": "本法不适用"
+    },
+    {
+      "rule": "vat:23#1",
+      "axis": "增值税起征点分支",
+      "value": "起征点以下",
+      "context": "同一纳税人同一期间和销售额，仅对起征点规则",
+      "effectAnchor": "起征点以下"
+    },
+    {
+      "rule": "vat:23#2",
+      "axis": "增值税起征点分支",
+      "value": "达到起征点",
+      "context": "同一纳税人同一期间和销售额，仅对起征点规则",
+      "effectAnchor": "依本法就全额"
+    }
+  ]
+}

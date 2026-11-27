@@ -1,0 +1,2192 @@
+[
+  {
+    "source": {
+      "article": 21,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 22,
+    "end": 24,
+    "quote": "前款",
+    "target": {
+      "article": 21,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 24,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本条",
+    "target": {
+      "article": 24,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 31,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 2,
+    "end": 7,
+    "quote": "本条第一款",
+    "target": {
+      "article": 31,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 36,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本条",
+    "target": {
+      "article": 36,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 36,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 36,
+      "paragraph": 2,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 42,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 8,
+    "end": 10,
+    "quote": "前款",
+    "target": {
+      "article": 42,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 42,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 17,
+    "end": 19,
+    "quote": "前款",
+    "target": {
+      "article": 42,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 174,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 23,
+    "end": 25,
+    "quote": "前款",
+    "target": {
+      "article": 174,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 179,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本条",
+    "target": {
+      "article": 179,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 278,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 50,
+    "end": 59,
+    "quote": "前款第六项至第八项",
+    "target": {
+      "article": 278,
+      "paragraph": 1,
+      "item": 6
+    }
+  },
+  {
+    "source": {
+      "article": 278,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 50,
+    "end": 59,
+    "quote": "前款第六项至第八项",
+    "target": {
+      "article": 278,
+      "paragraph": 1,
+      "item": 7
+    }
+  },
+  {
+    "source": {
+      "article": 278,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 50,
+    "end": 59,
+    "quote": "前款第六项至第八项",
+    "target": {
+      "article": 278,
+      "paragraph": 1,
+      "item": 8
+    }
+  },
+  {
+    "source": {
+      "article": 278,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 108,
+    "end": 110,
+    "quote": "前款",
+    "target": {
+      "article": 278,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 311,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 5,
+    "end": 7,
+    "quote": "前款",
+    "target": {
+      "article": 311,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 311,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 17,
+    "end": 20,
+    "quote": "前两款",
+    "target": {
+      "article": 311,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 311,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 17,
+    "end": 20,
+    "quote": "前两款",
+    "target": {
+      "article": 311,
+      "paragraph": 2,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 327,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 43,
+    "end": 60,
+    "quote": "本法第二百四十三条、第二百四十五条",
+    "target": {
+      "article": 243,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 327,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 43,
+    "end": 60,
+    "quote": "本法第二百四十三条、第二百四十五条",
+    "target": {
+      "article": 245,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 332,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 332,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 338,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 20,
+    "end": 29,
+    "quote": "本法第二百四十三条",
+    "target": {
+      "article": 243,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 358,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 33,
+    "end": 42,
+    "quote": "本法第二百四十三条",
+    "target": {
+      "article": 243,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 372,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 372,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 394,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 394,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 395,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 6,
+    "end": 8,
+    "quote": "前款",
+    "target": {
+      "article": 395,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 397,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 6,
+    "end": 8,
+    "quote": "前款",
+    "target": {
+      "article": 397,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 402,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 1,
+    "end": 30,
+    "quote": "本法第三百九十五条第一款第一项至第三项规定的财产或者第五项",
+    "target": {
+      "article": 395,
+      "paragraph": 1,
+      "item": 1
+    }
+  },
+  {
+    "source": {
+      "article": 402,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 1,
+    "end": 30,
+    "quote": "本法第三百九十五条第一款第一项至第三项规定的财产或者第五项",
+    "target": {
+      "article": 395,
+      "paragraph": 1,
+      "item": 2
+    }
+  },
+  {
+    "source": {
+      "article": 402,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 1,
+    "end": 30,
+    "quote": "本法第三百九十五条第一款第一项至第三项规定的财产或者第五项",
+    "target": {
+      "article": 395,
+      "paragraph": 1,
+      "item": 3
+    }
+  },
+  {
+    "source": {
+      "article": 402,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 1,
+    "end": 30,
+    "quote": "本法第三百九十五条第一款第一项至第三项规定的财产或者第五项",
+    "target": {
+      "article": 395,
+      "paragraph": 1,
+      "item": 5
+    }
+  },
+  {
+    "source": {
+      "article": 411,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 2,
+    "end": 11,
+    "quote": "本法第三百九十六条",
+    "target": {
+      "article": 396,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 412,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 412,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 414,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 20,
+    "end": 22,
+    "quote": "前款",
+    "target": {
+      "article": 414,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 425,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 425,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 430,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 430,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 447,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 447,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 452,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 452,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 466,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 20,
+    "end": 32,
+    "quote": "本法第一百四十二条第一款",
+    "target": {
+      "article": 142,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 474,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 9,
+    "end": 18,
+    "quote": "本法第一百三十七条",
+    "target": {
+      "article": 137,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 475,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 14,
+    "end": 23,
+    "quote": "本法第一百四十一条",
+    "target": {
+      "article": 141,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 484,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 18,
+    "end": 27,
+    "quote": "本法第一百三十七条",
+    "target": {
+      "article": 137,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 485,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 14,
+    "end": 23,
+    "quote": "本法第一百四十一条",
+    "target": {
+      "article": 141,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 497,
+      "paragraph": 1,
+      "item": 1
+    },
+    "start": 14,
+    "end": 22,
+    "quote": "本法第五百零六条",
+    "target": {
+      "article": 506,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 502,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 40,
+    "end": 42,
+    "quote": "前款",
+    "target": {
+      "article": 502,
+      "paragraph": 2,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 511,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 18,
+    "end": 20,
+    "quote": "前条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 520,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 52,
+    "end": 54,
+    "quote": "前条",
+    "target": {
+      "article": 519,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 528,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 5,
+    "end": 7,
+    "quote": "前条",
+    "target": {
+      "article": 527,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 580,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 1,
+    "end": 3,
+    "quote": "前款",
+    "target": {
+      "article": 580,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 582,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 45,
+    "end": 53,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 602,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 26,
+    "end": 45,
+    "quote": "本法第五百一十条、第五百一十一条第四项",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 602,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 26,
+    "end": 45,
+    "quote": "本法第五百一十条、第五百一十一条第四项",
+    "target": {
+      "article": 511,
+      "paragraph": 0,
+      "item": 4
+    }
+  },
+  {
+    "source": {
+      "article": 603,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 21,
+    "end": 29,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 607,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 21,
+    "end": 35,
+    "quote": "本法第六百零三条第二款第一项",
+    "target": {
+      "article": 603,
+      "paragraph": 2,
+      "item": 1
+    }
+  },
+  {
+    "source": {
+      "article": 608,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 11,
+    "end": 25,
+    "quote": "本法第六百零三条第二款第二项",
+    "target": {
+      "article": 603,
+      "paragraph": 2,
+      "item": 2
+    }
+  },
+  {
+    "source": {
+      "article": 613,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 38,
+    "end": 40,
+    "quote": "前条",
+    "target": {
+      "article": 612,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 616,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 26,
+    "end": 34,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 616,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 46,
+    "end": 58,
+    "quote": "本法第五百一十一条第一项",
+    "target": {
+      "article": 511,
+      "paragraph": 0,
+      "item": 1
+    }
+  },
+  {
+    "source": {
+      "article": 617,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 25,
+    "end": 42,
+    "quote": "本法第五百八十二条至第五百八十四条",
+    "target": {
+      "article": 582,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 617,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 25,
+    "end": 42,
+    "quote": "本法第五百八十二条至第五百八十四条",
+    "target": {
+      "article": 583,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 617,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 25,
+    "end": 42,
+    "quote": "本法第五百八十二条至第五百八十四条",
+    "target": {
+      "article": 584,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 619,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 39,
+    "end": 47,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 621,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 29,
+    "end": 32,
+    "quote": "前两款",
+    "target": {
+      "article": 621,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 621,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 29,
+    "end": 32,
+    "quote": "前两款",
+    "target": {
+      "article": 621,
+      "paragraph": 2,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 626,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 48,
+    "end": 71,
+    "quote": "本法第五百一十条、第五百一十一条第二项和第五项",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 626,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 48,
+    "end": 71,
+    "quote": "本法第五百一十条、第五百一十一条第二项和第五项",
+    "target": {
+      "article": 511,
+      "paragraph": 0,
+      "item": 2
+    }
+  },
+  {
+    "source": {
+      "article": 626,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 48,
+    "end": 71,
+    "quote": "本法第五百一十条、第五百一十一条第二项和第五项",
+    "target": {
+      "article": 511,
+      "paragraph": 0,
+      "item": 5
+    }
+  },
+  {
+    "source": {
+      "article": 627,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 36,
+    "end": 44,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 628,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 36,
+    "end": 44,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 637,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 40,
+    "end": 48,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 643,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 5,
+    "end": 10,
+    "quote": "前条第一款",
+    "target": {
+      "article": 642,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 654,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 5,
+    "end": 7,
+    "quote": "前款",
+    "target": {
+      "article": 654,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 658,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 47,
+    "end": 49,
+    "quote": "前款",
+    "target": {
+      "article": 658,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 660,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 2,
+    "end": 4,
+    "quote": "前款",
+    "target": {
+      "article": 660,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 674,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 39,
+    "end": 47,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 675,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 36,
+    "end": 44,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 687,
+      "paragraph": 2,
+      "item": 4
+    },
+    "start": 9,
+    "end": 11,
+    "quote": "本款",
+    "target": {
+      "article": 687,
+      "paragraph": 2,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 709,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 41,
+    "end": 49,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 713,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 24,
+    "end": 26,
+    "quote": "前款",
+    "target": {
+      "article": 713,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 721,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 39,
+    "end": 47,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 730,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 22,
+    "end": 30,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 757,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 45,
+    "end": 53,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 782,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 39,
+    "end": 47,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 806,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 58,
+    "end": 67,
+    "quote": "本法第七百九十三条",
+    "target": {
+      "article": 793,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 818,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 4,
+    "end": 6,
+    "quote": "前款",
+    "target": {
+      "article": 818,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 823,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 823,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 827,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 37,
+    "end": 46,
+    "quote": "本法第六百一十九条",
+    "target": {
+      "article": 619,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 827,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 5,
+    "end": 7,
+    "quote": "前款",
+    "target": {
+      "article": 827,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 828,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 5,
+    "end": 7,
+    "quote": "前款",
+    "target": {
+      "article": 828,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 831,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 42,
+    "end": 50,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 833,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 41,
+    "end": 49,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 858,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 65,
+    "end": 73,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 858,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 7,
+    "end": 9,
+    "quote": "前款",
+    "target": {
+      "article": 858,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 861,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 58,
+    "end": 66,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 868,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 868,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 872,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 14,
+    "end": 16,
+    "quote": "前款",
+    "target": {
+      "article": 872,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 873,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 14,
+    "end": 16,
+    "quote": "前款",
+    "target": {
+      "article": 873,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 875,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 59,
+    "end": 67,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 889,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 21,
+    "end": 29,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 894,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 5,
+    "end": 7,
+    "quote": "前款",
+    "target": {
+      "article": 894,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 902,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 22,
+    "end": 30,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 906,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 5,
+    "end": 7,
+    "quote": "前款",
+    "target": {
+      "article": 906,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 946,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 2,
+    "end": 4,
+    "quote": "前款",
+    "target": {
+      "article": 946,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 949,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 8,
+    "end": 10,
+    "quote": "前款",
+    "target": {
+      "article": 949,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 955,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 56,
+    "end": 64,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 956,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 4,
+    "end": 6,
+    "quote": "前款",
+    "target": {
+      "article": 956,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 963,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 46,
+    "end": 54,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 976,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 22,
+    "end": 30,
+    "quote": "本法第五百一十条",
+    "target": {
+      "article": 510,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 978,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 40,
+    "end": 49,
+    "quote": "本法第九百七十二条",
+    "target": {
+      "article": 972,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 979,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 22,
+    "end": 24,
+    "quote": "前款",
+    "target": {
+      "article": 979,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 980,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 10,
+    "end": 12,
+    "quote": "前条",
+    "target": {
+      "article": 979,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 980,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 52,
+    "end": 57,
+    "quote": "前条第一款",
+    "target": {
+      "article": 979,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 990,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 1,
+    "end": 3,
+    "quote": "前款",
+    "target": {
+      "article": 990,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1000,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 7,
+    "end": 9,
+    "quote": "前款",
+    "target": {
+      "article": 1000,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1006,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 11,
+    "end": 13,
+    "quote": "前款",
+    "target": {
+      "article": 1006,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1007,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 2,
+    "end": 4,
+    "quote": "前款",
+    "target": {
+      "article": 1007,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1026,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 9,
+    "end": 14,
+    "quote": "前条第二项",
+    "target": {
+      "article": 1025,
+      "paragraph": 0,
+      "item": 2
+    }
+  },
+  {
+    "source": {
+      "article": 1062,
+      "paragraph": 1,
+      "item": 4
+    },
+    "start": 12,
+    "end": 25,
+    "quote": "本法第一千零六十三条第三项",
+    "target": {
+      "article": 1063,
+      "paragraph": 0,
+      "item": 3
+    }
+  },
+  {
+    "source": {
+      "article": 1065,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 79,
+    "end": 98,
+    "quote": "本法第一千零六十二条、第一千零六十三条",
+    "target": {
+      "article": 1062,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1065,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 79,
+    "end": 98,
+    "quote": "本法第一千零六十二条、第一千零六十三条",
+    "target": {
+      "article": 1063,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1077,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 1077,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1085,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 1085,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1099,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 20,
+    "end": 54,
+    "quote": "本法第一千零九十三条第三项、第一千零九十四条第三项和第一千一百零二条",
+    "target": {
+      "article": 1093,
+      "paragraph": 0,
+      "item": 3
+    }
+  },
+  {
+    "source": {
+      "article": 1099,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 20,
+    "end": 54,
+    "quote": "本法第一千零九十三条第三项、第一千零九十四条第三项和第一千一百零二条",
+    "target": {
+      "article": 1094,
+      "paragraph": 0,
+      "item": 3
+    }
+  },
+  {
+    "source": {
+      "article": 1099,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 20,
+    "end": 54,
+    "quote": "本法第一千零九十三条第三项、第一千零九十四条第三项和第一千一百零二条",
+    "target": {
+      "article": 1102,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1099,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 23,
+    "end": 36,
+    "quote": "本法第一千零九十八条第一项",
+    "target": {
+      "article": 1098,
+      "paragraph": 0,
+      "item": 1
+    }
+  },
+  {
+    "source": {
+      "article": 1100,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 39,
+    "end": 55,
+    "quote": "前款和本法第一千零九十八条第一项",
+    "target": {
+      "article": 1100,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1100,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 39,
+    "end": 55,
+    "quote": "前款和本法第一千零九十八条第一项",
+    "target": {
+      "article": 1098,
+      "paragraph": 0,
+      "item": 1
+    }
+  },
+  {
+    "source": {
+      "article": 1103,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 30,
+    "end": 74,
+    "quote": "本法第一千零九十三条第三项、第一千零九十四条第三项、第一千零九十八条和第一千一百条第一款",
+    "target": {
+      "article": 1093,
+      "paragraph": 0,
+      "item": 3
+    }
+  },
+  {
+    "source": {
+      "article": 1103,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 30,
+    "end": 74,
+    "quote": "本法第一千零九十三条第三项、第一千零九十四条第三项、第一千零九十八条和第一千一百条第一款",
+    "target": {
+      "article": 1094,
+      "paragraph": 0,
+      "item": 3
+    }
+  },
+  {
+    "source": {
+      "article": 1103,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 30,
+    "end": 74,
+    "quote": "本法第一千零九十三条第三项、第一千零九十四条第三项、第一千零九十八条和第一千一百条第一款",
+    "target": {
+      "article": 1098,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1103,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 30,
+    "end": 74,
+    "quote": "本法第一千零九十三条第三项、第一千零九十四条第三项、第一千零九十八条和第一千一百条第一款",
+    "target": {
+      "article": 1100,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1109,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "前款",
+    "target": {
+      "article": 1109,
+      "paragraph": 2,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1125,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 4,
+    "end": 13,
+    "quote": "前款第三项至第五项",
+    "target": {
+      "article": 1125,
+      "paragraph": 1,
+      "item": 3
+    }
+  },
+  {
+    "source": {
+      "article": 1125,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 4,
+    "end": 13,
+    "quote": "前款第三项至第五项",
+    "target": {
+      "article": 1125,
+      "paragraph": 1,
+      "item": 4
+    }
+  },
+  {
+    "source": {
+      "article": 1125,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 4,
+    "end": 13,
+    "quote": "前款第三项至第五项",
+    "target": {
+      "article": 1125,
+      "paragraph": 1,
+      "item": 5
+    }
+  },
+  {
+    "source": {
+      "article": 1125,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 5,
+    "end": 10,
+    "quote": "本条第一款",
+    "target": {
+      "article": 1125,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1176,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 10,
+    "end": 30,
+    "quote": "本法第一千一百九十八条至第一千二百零一条",
+    "target": {
+      "article": 1198,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1176,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 10,
+    "end": 30,
+    "quote": "本法第一千一百九十八条至第一千二百零一条",
+    "target": {
+      "article": 1199,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1176,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 10,
+    "end": 30,
+    "quote": "本法第一千一百九十八条至第一千二百零一条",
+    "target": {
+      "article": 1200,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1176,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 10,
+    "end": 30,
+    "quote": "本法第一千一百九十八条至第一千二百零一条",
+    "target": {
+      "article": 1201,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1206,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 2,
+    "end": 4,
+    "quote": "前款",
+    "target": {
+      "article": 1206,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1207,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 22,
+    "end": 24,
+    "quote": "前条",
+    "target": {
+      "article": 1206,
+      "paragraph": 0,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1219,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 7,
+    "end": 9,
+    "quote": "前款",
+    "target": {
+      "article": 1219,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1224,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 0,
+    "end": 5,
+    "quote": "前款第一项",
+    "target": {
+      "article": 1224,
+      "paragraph": 1,
+      "item": 1
+    }
+  },
+  {
+    "source": {
+      "article": 1225,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 9,
+    "end": 11,
+    "quote": "前款",
+    "target": {
+      "article": 1225,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1254,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 28,
+    "end": 30,
+    "quote": "前款",
+    "target": {
+      "article": 1254,
+      "paragraph": 1,
+      "item": 0
+    }
+  },
+  {
+    "source": {
+      "article": 1254,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 2,
+    "end": 7,
+    "quote": "本条第一款",
+    "target": {
+      "article": 1254,
+      "paragraph": 1,
+      "item": 0
+    }
+  }
+]

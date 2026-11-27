@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#13213b" />
+    <title>律览 · 四法关系图谱</title>
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./graph.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到图谱</a>
+    <header class="top">
+      <div class="frame topin">
+        <a class="brand" href="./"
+          ><img src="./mark.svg" alt="" width="34" height="34" />律览</a
+        >
+        <nav aria-label="研究工具">
+          <a href="./" aria-current="page">关系图谱</a
+          ><a href="./compare/">法条比对</a><a href="./civil/">民法典研究台</a><a href="./tax/">税法测算</a>
+        </nav>
+        <button class="open-search" id="find" type="button">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="6.5" />
+            <path d="m15 15 5 5" /></svg
+          ><span>搜索法律、条号或关键词</span><kbd>⌘ K</kbd>
+        </button>
+      </div>
+    </header>
+    <main class="frame" id="main" tabindex="-1">
+      <section class="intro">
+        <div>
+          <h1>四法关系图谱</h1>
+          <p>沿着条文引用与共同主题，探索民法典和三部税法之间的联系。</p>
+        </div>
+        <div class="metrics">
+          <div><strong>4</strong><small>收录法律</small></div>
+          <div><strong id="count">—</strong><small>收录法条</small></div>
+        </div>
+      </section>
+      <div class="layout">
+        <section class="stage" aria-labelledby="scene-heading">
+          <div class="stage-head">
+            <h2 id="scene-heading">三维关系网络</h2>
+            <span class="view-count" id="view-count" aria-live="polite"></span>
+          </div>
+          <div class="control-row">
+            <div class="segments" aria-label="视图模式">
+              <button data-mode="overview">跨法总览</button
+              ><button data-mode="all">全量网络</button
+              ><button data-mode="focus" hidden>条文邻域</button>
+            </div>
+            <div class="pickers">
+              <label class="law-filter"
+                ><span>主题</span
+                ><select id="topic-picker">
+                  <option value="">选择主题</option>
+                </select></label
+              ><label class="law-filter"
+                ><span>范围</span
+                ><select id="law-filter">
+                  <option value="all">全部法律</option>
+                  <option value="civil">民法典</option>
+                  <option value="pit">个人所得税法</option>
+                  <option value="vat">增值税法</option>
+                  <option value="cit">企业所得税法</option>
+                </select></label
+              >
+            </div>
+          </div>
+          <div id="graph" aria-label="可旋转的三维法律关系网络">
+            <p class="loading" role="status">正在载入法条关系…</p>
+          </div>
+          <div class="law-key" aria-label="节点颜色">
+            <span class="dot civil">民法典</span
+            ><span class="dot pit">个人所得税法</span
+            ><span class="dot vat">增值税法</span
+            ><span class="dot cit">企业所得税法</span
+            ><span class="dot ext">外部法律</span>
+          </div>
+          <fieldset class="edge-filter">
+            <legend>显示连线</legend>
+            <label
+              ><input type="checkbox" value="citation" checked />原文引用</label
+            ><label
+              ><input type="checkbox" value="topic" checked />主题关联</label
+            ><label
+              ><input type="checkbox" value="contains" checked />法条归属</label
+            >
+          </fieldset>
+        </section>
+        <aside class="inspector" aria-labelledby="ins-title">
+          <div class="ins-head">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m4 7 8-4 8 4-8 4-8-4Zm0 5 8 4 8-4M4 17l8 4 8-4" />
+            </svg>
+            <h2 id="ins-title">关联解读</h2>
+          </div>
+          <div id="detail" aria-live="polite"></div>
+        </aside>
+      </div>
+      <section class="index">
+        <div class="index-head">
+          <div>
+            <h2>关系索引</h2>
+            <p id="index-summary">点击一项，核对关联两端与原文依据。</p>
+          </div>
+          <label
+            >检索当前关系<input
+              id="edge-search"
+              type="search"
+              placeholder="如：租赁、捐赠、条号"
+          /></label>
+        </div>
+        <div id="edge-list"></div>
+        <div id="paging"></div>
+      </section>
+    </main>
+    <footer class="frame">
+      <strong>律览</strong><span>法律原文与 Lean 模型研究台</span
+      ><a href="./compare/">法条比对</a><a href="./civil/">民法典研究台</a><a href="./tax/">税法测算</a>
+    </footer>
+    <dialog id="search-dialog">
+      <form method="dialog" class="dialog-head">
+        <h2>检索四部法律</h2>
+        <button aria-label="关闭搜索">×</button>
+      </form>
+      <input
+        id="query"
+        type="search"
+        placeholder="输入「民法典 657」「增值税法」或关键词"
+        aria-label="搜索法律、条号或关键词"
+        autocomplete="off"
+      />
+      <div id="search-info" role="status"></div>
+      <div id="hits"></div>
+    </dialog>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

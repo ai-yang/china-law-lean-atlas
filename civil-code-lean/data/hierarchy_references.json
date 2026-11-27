@@ -1,0 +1,898 @@
+[
+  {
+    "source": {
+      "article": 53,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 15,
+    "end": 20,
+    "quote": "本法第六编",
+    "target": {
+      "book": "第六编　继承",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 96,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本节",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": "第三章　法人",
+      "section": "第四节　特别法人"
+    }
+  },
+  {
+    "source": {
+      "article": 108,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 8,
+    "end": 10,
+    "quote": "本章",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": "第四章　非法人组织",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 108,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 18,
+    "end": 26,
+    "quote": "本编第三章第一节",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": "第三章　法人",
+      "section": "第一节　一般规定"
+    }
+  },
+  {
+    "source": {
+      "article": 205,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第二编　物权",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 232,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 4,
+    "end": 6,
+    "quote": "本节",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第一分编　通则",
+      "chapter": "第二章　物权的设立、变更、转让和消灭",
+      "section": "第三节　其他规定"
+    }
+  },
+  {
+    "source": {
+      "article": 239,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本章",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第一分编　通则",
+      "chapter": "第三章　物权的保护",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 285,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 23,
+    "end": 36,
+    "quote": "本法第三编有关物业服务合同",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第二十四章　物业服务合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 310,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 28,
+    "end": 30,
+    "quote": "本章",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第二分编　所有权",
+      "chapter": "第八章　共有",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 343,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 20,
+    "end": 22,
+    "quote": "本编",
+    "target": {
+      "book": "第二编　物权",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 371,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 16,
+    "end": 18,
+    "quote": "本章",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第三分编　用益物权",
+      "chapter": "第十四章　居住权",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 424,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 9,
+    "end": 11,
+    "quote": "本节",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第四分编　担保物权",
+      "chapter": "第十七章　抵押权",
+      "section": "第二节　最高额抵押权"
+    }
+  },
+  {
+    "source": {
+      "article": 424,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 17,
+    "end": 22,
+    "quote": "本章第一节",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第四分编　担保物权",
+      "chapter": "第十七章　抵押权",
+      "section": "第一节　一般抵押权"
+    }
+  },
+  {
+    "source": {
+      "article": 439,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 8,
+    "end": 10,
+    "quote": "本节",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第四分编　担保物权",
+      "chapter": "第十八章　质权",
+      "section": "第一节　动产质权"
+    }
+  },
+  {
+    "source": {
+      "article": 439,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 20,
+    "end": 29,
+    "quote": "本编第十七章第二节",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第四分编　担保物权",
+      "chapter": "第十七章　抵押权",
+      "section": "第二节　最高额抵押权"
+    }
+  },
+  {
+    "source": {
+      "article": 446,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 7,
+    "end": 9,
+    "quote": "本节",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第四分编　担保物权",
+      "chapter": "第十八章　质权",
+      "section": "第二节　权利质权"
+    }
+  },
+  {
+    "source": {
+      "article": 446,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 15,
+    "end": 20,
+    "quote": "本章第一节",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第四分编　担保物权",
+      "chapter": "第十八章　质权",
+      "section": "第一节　动产质权"
+    }
+  },
+  {
+    "source": {
+      "article": 463,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第三编　合同",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 464,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 51,
+    "end": 53,
+    "quote": "本编",
+    "target": {
+      "book": "第三编　合同",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 467,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 20,
+    "end": 24,
+    "quote": "本编通则",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第一分编　通则",
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 467,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 35,
+    "end": 37,
+    "quote": "本编",
+    "target": {
+      "book": "第三编　合同",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 468,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 39,
+    "end": 43,
+    "quote": "本编通则",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第一分编　通则",
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 497,
+      "paragraph": 1,
+      "item": 1
+    },
+    "start": 2,
+    "end": 13,
+    "quote": "本法第一编第六章第三节",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": "第六章　民事法律行为",
+      "section": "第三节　民事法律行为的效力"
+    }
+  },
+  {
+    "source": {
+      "article": 505,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 22,
+    "end": 33,
+    "quote": "本法第一编第六章第三节",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": "第六章　民事法律行为",
+      "section": "第三节　民事法律行为的效力"
+    }
+  },
+  {
+    "source": {
+      "article": 505,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 34,
+    "end": 36,
+    "quote": "本编",
+    "target": {
+      "book": "第三编　合同",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 508,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第三编　合同",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 508,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 16,
+    "end": 24,
+    "quote": "本法第一编第六章",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": "第六章　民事法律行为",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 521,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 8,
+    "end": 10,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第一分编　通则",
+      "chapter": "第四章　合同的履行",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 690,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 8,
+    "end": 10,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第十三章　保证合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 690,
+      "paragraph": 2,
+      "item": 0
+    },
+    "start": 18,
+    "end": 29,
+    "quote": "本法第二编最高额抵押权",
+    "target": {
+      "book": "第二编　物权",
+      "division": "第四分编　担保物权",
+      "chapter": "第十七章　抵押权",
+      "section": "第二节　最高额抵押权"
+    }
+  },
+  {
+    "source": {
+      "article": 769,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第十六章　保理合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 769,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 10,
+    "end": 15,
+    "quote": "本编第六章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第一分编　通则",
+      "chapter": "第六章　合同的变更和转让",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 796,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 58,
+    "end": 64,
+    "quote": "本编委托合同",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第二十三章　委托合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 808,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第十八章　建设工程合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 842,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 83,
+    "end": 85,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第十九章　运输合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 876,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 45,
+    "end": 47,
+    "quote": "本节",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第二十章　技术合同",
+      "section": "第三节　技术转让合同和技术许可合同"
+    }
+  },
+  {
+    "source": {
+      "article": 918,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第二十二章　仓储合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 960,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第二十五章　行纪合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 966,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第二十六章　中介合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 975,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 18,
+    "end": 20,
+    "quote": "本章",
+    "target": {
+      "book": "第三编　合同",
+      "division": "第二分编　典型合同",
+      "chapter": "第二十七章　合伙合同",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 989,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第四编　人格权",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1001,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 25,
+    "end": 30,
+    "quote": "本法第一编",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1001,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 31,
+    "end": 34,
+    "quote": "第五编",
+    "target": {
+      "book": "第五编　婚姻家庭",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1001,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 62,
+    "end": 64,
+    "quote": "本编",
+    "target": {
+      "book": "第四编　人格权",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1030,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 25,
+    "end": 27,
+    "quote": "本编",
+    "target": {
+      "book": "第四编　人格权",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1040,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第五编　婚姻家庭",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1096,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 56,
+    "end": 61,
+    "quote": "本法第一编",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1107,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 44,
+    "end": 46,
+    "quote": "本章",
+    "target": {
+      "book": "第五编　婚姻家庭",
+      "division": null,
+      "chapter": "第五章　收养",
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1113,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 1,
+    "end": 6,
+    "quote": "本法第一编",
+    "target": {
+      "book": "第一编　总则",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1113,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 24,
+    "end": 26,
+    "quote": "本编",
+    "target": {
+      "book": "第五编　婚姻家庭",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1119,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第六编　继承",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1127,
+      "paragraph": 3,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第六编　继承",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1127,
+      "paragraph": 4,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第六编　继承",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1127,
+      "paragraph": 5,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第六编　继承",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1164,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 0,
+    "end": 2,
+    "quote": "本编",
+    "target": {
+      "book": "第七编　侵权责任",
+      "division": null,
+      "chapter": null,
+      "section": null
+    }
+  },
+  {
+    "source": {
+      "article": 1212,
+      "paragraph": 1,
+      "item": 0
+    },
+    "start": 82,
+    "end": 84,
+    "quote": "本章",
+    "target": {
+      "book": "第七编　侵权责任",
+      "division": null,
+      "chapter": "第五章　机动车交通事故责任",
+      "section": null
+    }
+  }
+]

@@ -1,0 +1,10 @@
+.chain-box { margin-block:1.2rem .5rem; border-block-start:1px solid #cedcdc; padding-block-start:1rem; }
+.chain-box summary { cursor:pointer; color:#225651; font-weight:650; }
+.chain-body { padding:.8rem 0; }
+.chain-body p { line-height:1.65; }
+.chain-field { display:flex; flex-direction:column; align-items:stretch; gap:.35rem; font-size:.92rem; }
+.chain-field select,.chain-field input { padding:.42rem .55rem; font:inherit; border:1px solid #b7caca; border-radius:5px; background:white; color:#223748; }
+.chain-custom:not([hidden]),.chain-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:.7rem 1rem; }
+.chain-confirm { display:flex; align-items:start; gap:.45rem; margin:1rem 0; }
+.chain-confirm input { width:1.1rem; height:1.1rem; flex:none; }
+.chain-result { padding:.7rem; border-left:3px solid #498178; background:#eff6f3; }

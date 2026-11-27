@@ -1,0 +1,31 @@
+{
+  "title": "中华人民共和国民法典",
+  "adopted_on": "2020-05-28",
+  "adopted_by": "第十三届全国人民代表大会第三次会议",
+  "effective_on": "2021-01-01",
+  "snapshot_date": "2026-11-26",
+  "sources": [
+    {
+      "role": "自然段与列项解析底本",
+      "publisher": "中华人民共和国最高人民检察院",
+      "credited_source": "新华网",
+      "page_date": "2020-06-02",
+      "url": "https://www.spp.gov.cn/spp/zdgz/202006/t20200602_463886.shtml",
+      "file": "spp-20200602.html",
+      "bytes": 488833,
+      "sha256": "baf60cd0e4f3e3ffc2ca6533731fc8faa246db0b47b694ef00fa0053cf56b462"
+    },
+    {
+      "role": "独立载体的逐字校验与印刷版阅读",
+      "publisher": "黄石市国防动员办公室",
+      "credited_source": "国家法律法规数据库",
+      "page_date": "2023-05-16",
+      "landing_page": "https://rfb.huangshi.gov.cn/ztzl/pfzl/202305/t20230516_1014582.html",
+      "url": "https://rfb.huangshi.gov.cn/ztzl/pfzl/202305/P020230516560162227536.pdf",
+      "file": "civil-code-2020.pdf",
+      "pages": 246,
+      "bytes": 806944,
+      "sha256": "1996a6f1a208d69f3f1664c23d55c56c2e331c9f5d399aca425b29fbf5891afb"
+    }
+  ]
+}

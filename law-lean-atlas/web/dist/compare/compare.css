@@ -1,0 +1,419 @@
+.study {
+  max-width: 1340px;
+  padding-bottom: 60px;
+}
+.study .intro {
+  margin: 42px 0 26px;
+}
+.study .intro p {
+  max-width: 58ch;
+}
+.paper {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+.picker {
+  overflow: hidden;
+}
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+  padding: 21px 24px;
+}
+.picker fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.picker legend {
+  padding: 0;
+  margin-bottom: 12px;
+  font-weight: 680;
+  font-size: 16px;
+}
+.letter {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  margin-right: 5px;
+  border-radius: 5px;
+  background: #e6f3ef;
+  color: #116b5b;
+  font:
+    700 13px/1 ui-monospace,
+    monospace;
+}
+.letter.alt {
+  background: #e8eef9;
+  color: #345786;
+}
+.inputs {
+  display: grid;
+  grid-template-columns: minmax(112px, 1.8fr) minmax(65px, 1fr);
+  gap: 8px;
+}
+.inputs label,
+.rulelabel {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.inputs select,
+.inputs input,
+.rulelabel select {
+  width: 100%;
+  padding: 8px 9px;
+  color: var(--ink);
+  font-size: 15px;
+  border: 1px solid #cbd5da;
+  background: white;
+  border-radius: 6px;
+  min-height: 42px;
+}
+.swap,
+.run {
+  align-self: end;
+  min-height: 42px;
+}
+.swap {
+  font-size: 22px;
+  color: var(--teal);
+  padding: 0 12px;
+}
+.run {
+  background: #176b62;
+  color: white;
+  border-color: #176b62;
+  padding: 8px 21px;
+  font-weight: 680;
+}
+.shortcuts {
+  border-top: 1px solid #e5eaec;
+  background: #f9fbfa;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 17px;
+  padding: 10px 24px;
+  font-size: 13px;
+}
+.shortcuts span,
+.status,
+.sub {
+  color: var(--muted);
+}
+.shortcuts a {
+  text-decoration: none;
+}
+.shortcuts a:hover {
+  text-decoration: underline;
+}
+.status {
+  margin: 14px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.status.alert {
+  color: #8c4221;
+  font-weight: 600;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.law-card {
+  position: relative;
+  overflow: hidden;
+  padding: 20px 23px;
+}
+.law-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: var(--lawcolor);
+}
+.law-card h2,
+.panel h2,
+.study h3,
+.study p {
+  overflow-wrap: anywhere;
+}
+.law-card h2 {
+  margin: 7px 0;
+  font:
+    700 1.45rem/1.35 "Songti SC",
+    "STSong",
+    serif;
+}
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 14px;
+}
+.meta b {
+  color: #273e4c;
+}
+.sources {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 13px;
+  font-size: 13px;
+}
+details > summary {
+  cursor: pointer;
+}
+.law-card details {
+  font-size: 14px;
+  color: #39525c;
+  line-height: 1.6;
+}
+.law-card details[open] summary {
+  font-weight: 650;
+}
+.bodytext {
+  white-space: pre-line;
+  margin: 10px 0;
+  color: var(--ink);
+}
+.panel {
+  margin-top: 16px;
+  padding: 22px 24px;
+}
+.panel h2 {
+  margin: 0 0 11px;
+  font-size: 1.2rem;
+}
+.sub {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 6px 0 14px;
+}
+.edge {
+  border-top: 1px solid #e0e7e6;
+  padding: 12px 0;
+}
+.edge:last-child {
+  padding-bottom: 0;
+}
+.edge h3 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  font-size: 16px;
+}
+.badge {
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  font-weight: 650;
+  padding: 4px 7px;
+  line-height: 1.25;
+  background: #edf3f3;
+  color: #425761;
+  border-radius: 4px;
+}
+.edge.bridge .badge {
+  color: #14665c;
+  background: #e7f3ee;
+}
+.edge p,
+.method p {
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 6px 0;
+  color: #40535c;
+}
+.edge blockquote {
+  margin: 10px 0 0;
+  border-left: 2px solid #b0c6c2;
+  padding-left: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.edge blockquote span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+.edge details summary {
+  color: var(--teal);
+  font-size: 14px;
+}
+.proofcard {
+  background: #f7f9f9;
+  padding: 13px 14px;
+  border-radius: 7px;
+  border: 1px solid #e0e6e5;
+  overflow-wrap: anywhere;
+}
+.rulelabel select {
+  margin-top: 3px;
+}
+.rulekind {
+  font-size: 12px;
+  color: var(--muted);
+  display: block;
+  margin: 12px 0 3px;
+}
+.rulevalue {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.verdict {
+  margin-top: 17px;
+  padding: 13px 16px;
+  background: #eef4f5;
+  border-radius: 7px;
+  color: #233d47;
+}
+.verdict strong {
+  display: block;
+  font-size: 16px;
+}
+.verdict p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.checks {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+.check {
+  border: 1px solid #dde4e5;
+  border-radius: 7px;
+  padding: 11px 12px;
+}
+.check h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #405560;
+}
+.check b {
+  display: block;
+  margin-top: 8px;
+  color: #244653;
+}
+.check summary {
+  font-size: 13px;
+  margin-top: 6px;
+  color: var(--teal);
+}
+.check ul {
+  margin: 7px 0 0;
+  padding-left: 17px;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.method {
+  margin-top: 17px;
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+  color: #40585f;
+  font-size: 14px;
+}
+.method code {
+  display: block;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+  background: #eff3f4;
+  padding: 10px;
+  border-radius: 5px;
+}
+@media (max-width: 920px) {
+  .fields {
+    gap: 11px;
+    padding: 17px;
+  }
+  .inputs {
+    grid-template-columns: 1fr 64px;
+  }
+  .run {
+    padding: 8px 11px;
+  }
+  .shortcuts {
+    padding-inline: 17px;
+  }
+}
+@media (max-width: 720px) {
+  .study .intro {
+    margin: 23px 0 16px;
+  }
+  .study .metrics {
+    display: none;
+  }
+  .fields {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .fields fieldset {
+    grid-column: 1;
+  }
+  .fields .swap {
+    grid-column: 2;
+    grid-row: 1/3;
+    align-self: center;
+  }
+  .fields .run {
+    grid-column: 1/-1;
+  }
+  .inputs {
+    grid-template-columns: minmax(112px, 1fr) minmax(65px, 0.5fr);
+  }
+  .shortcuts {
+    gap: 6px 12px;
+  }
+  .study .pair,
+  .checks {
+    grid-template-columns: 1fr;
+  }
+  .panel,
+  .law-card {
+    padding: 16px;
+  }
+  .top .topin {
+    gap: 8px;
+  }
+  .top nav {
+    overflow: auto;
+    gap: 16px;
+  }
+  .top nav a {
+    white-space: nowrap;
+  }
+  .status {
+    margin: 12px 0;
+  }
+}
+.prior {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 9px;
+  font-size: 13px;
+}
+.prior select {
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 5px;
+}

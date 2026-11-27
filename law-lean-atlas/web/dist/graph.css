@@ -1,0 +1,133 @@
+.lg-space {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: inherit;
+  color: #d6e6fd;
+  background: radial-gradient(
+    ellipse at 46% 42%,
+    #152b44 0%,
+    #102236 50%,
+    #0a1727 100%
+  );
+  font-family: inherit;
+}
+.lg-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  touch-action: none;
+  cursor: grab;
+}
+.lg-canvas:focus-visible {
+  outline: 2px solid #a9d5ff;
+  outline-offset: -4px;
+}
+.lg-space.is-dragging .lg-canvas {
+  cursor: grabbing;
+}
+.lg-space.is-picking:not(.is-dragging) .lg-canvas {
+  cursor: pointer;
+}
+.lg-tools {
+  position: absolute;
+  display: flex;
+  gap: 2px;
+  bottom: 12px;
+  right: 12px;
+  z-index: 2;
+  padding: 2px;
+  border: 1px solid #3a4c60;
+  background: #132639ed;
+  border-radius: 8px;
+}
+.lg-tools button {
+  color: #d6e6f8;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.lg-tools button:hover,
+.lg-tools button:focus-visible {
+  background: #29455e;
+  color: white;
+}
+.lg-tools button:focus-visible {
+  outline: 2px solid #9fcafa;
+}
+.lg-tools svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+.lg-hint {
+  position: absolute;
+  bottom: 19px;
+  left: 14px;
+  color: #c0cfe3;
+  padding: 3px 6px;
+  background: #0e2033d4;
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  pointer-events: none;
+}
+.lg-tip {
+  position: absolute;
+  max-width: min(270px, 76%);
+  padding: 6px 10px;
+  background: #eff5ff;
+  color: #182b40;
+  box-shadow: 0 4px 16px #030c1c4a;
+  border-radius: 5px;
+  pointer-events: none;
+  font-size: 13px;
+  line-height: 1.4;
+  z-index: 3;
+}
+.lg-space .lg-tip[hidden] {
+  display: none;
+}
+.lg-empty {
+  position: absolute;
+  inset: 0 10% 40px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  line-height: 1.6;
+  color: #c5d3e6;
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .lg-space {
+    min-height: 340px;
+  }
+  .lg-tools {
+    right: 8px;
+    bottom: 8px;
+  }
+  .lg-hint {
+    left: 6px;
+    bottom: 13px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 420px) {
+  .lg-hint {
+    bottom: 54px;
+  }
+}

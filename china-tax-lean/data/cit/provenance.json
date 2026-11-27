@@ -1,0 +1,12 @@
+{
+  "title": "中华人民共和国企业所得税法",
+  "adopted": "2007-03-16",
+  "original_effective": "2008-01-01",
+  "version": "2018-12-29第二次修正",
+  "retrieved": "2026-11-26",
+  "official_status": "全文有效",
+  "sources": [
+    {"publisher": "国家税务总局政策法规库", "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193018/content.html", "file": "raw/enterprise-income-tax.html", "sha256": "6b5242d655fb681eb391ed81562b47225d14bf447025c16e21dfc44237533938"},
+    {"publisher": "国家税务总局天津市税务局", "url": "https://tianjin.chinatax.gov.cn/11200000000/0300/030004/03000418/20240123165804638.shtml", "file": "raw/tianjin.html", "sha256": "35075bacc6593315cef88602547c6c5bd92f236bbb473ca244864d4366b2dc38"}
+  ]
+}

@@ -1,0 +1,2201 @@
+{
+  "scope": {
+    "higher_level": "编、分编、章、节指针未能唯一匹配目录节点。能唯一匹配的见 hierarchy_references.json，定位节点仅限原文明示范围，不展开为其下各条，也不据此判断所有条款均适用。",
+    "general_or_external": "命中书名号、宪法、本法及部分法律规定或有关规定等模式，含用语说明。泛指、外法与主题引用仅作抽样式索引。",
+    "topic_within_node": "章编可以定位，随后限定的主题须结合具体条款审阅。",
+    "unresolved_locator": "条款项指针疑似省略父定位或不属于已实现语法，需对照原文核查。",
+    "offsets": "start/end 为 source 指向的款或项 text 中从 0 起的 Unicode 字符半开区间。",
+    "limits": "未按语义识别全部指代、转致、例外或外部法律；目标存在性与效力、适用性分别核查。"
+  },
+  "occurrences": [
+    {
+      "source": {
+        "article": 1,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 60,
+      "end": 62,
+      "quote": "宪法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 65,
+      "end": 67,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 11,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 12,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 28,
+      "end": 34,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 31,
+        "paragraph": 3,
+        "item": 0
+      },
+      "start": 69,
+      "end": 73,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 47,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 37,
+      "end": 39,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 58,
+        "paragraph": 3,
+        "item": 0
+      },
+      "start": 5,
+      "end": 14,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 68,
+        "paragraph": 1,
+        "item": 3
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 68,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 5,
+      "end": 14,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 69,
+        "paragraph": 1,
+        "item": 5
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 70,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 29,
+      "end": 40,
+      "quote": "法律、行政法规另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 71,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 30,
+      "end": 43,
+      "quote": "参照适用公司法律的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 72,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 34,
+      "end": 40,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 74,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 13,
+      "end": 22,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 89,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 13,
+      "end": 19,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 103,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 8,
+      "end": 17,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 104,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 33,
+      "end": 39,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 106,
+        "paragraph": 1,
+        "item": 3
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 115,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 10,
+      "end": 14,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 116,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 10,
+      "end": 14,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 117,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 12,
+      "end": 16,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 123,
+        "paragraph": 2,
+        "item": 8
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 126,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 6,
+      "end": 10,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 129,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 20,
+      "end": 24,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 129,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 29,
+      "end": 33,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 131,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 14,
+      "end": 18,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 135,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 26,
+      "end": 35,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 136,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 15,
+      "end": 21,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 136,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 5,
+      "end": 9,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 138,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 18,
+      "end": 24,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 140,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 6,
+      "end": 10,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 146,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 25,
+      "end": 29,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 157,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 105,
+      "end": 111,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 161,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 2,
+      "end": 6,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 175,
+        "paragraph": 1,
+        "item": 4
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 176,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 6,
+      "end": 10,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 178,
+        "paragraph": 3,
+        "item": 0
+      },
+      "start": 6,
+      "end": 10,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 179,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 180,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 23,
+      "end": 29,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 188,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 24,
+      "end": 30,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 188,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 35,
+      "end": 41,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 197,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 23,
+      "end": 27,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 199,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 199,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 29,
+      "end": 35,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 201,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 11,
+      "end": 15,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 204,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 9,
+      "end": 11,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 204,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 17,
+      "end": 23,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 208,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 22,
+      "end": 26,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 208,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 44,
+      "end": 48,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 209,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 42,
+      "end": 48,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 210,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 34,
+      "end": 43,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 212,
+        "paragraph": 1,
+        "item": 4
+      },
+      "start": 0,
+      "end": 9,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 214,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 20,
+      "end": 24,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 215,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 30,
+      "end": 36,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 224,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 22,
+      "end": 28,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 232,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 19,
+      "end": 23,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 242,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 243,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 12,
+      "end": 16,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 244,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 39,
+      "end": 43,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 245,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 18,
+      "end": 22,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 246,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 246,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 18,
+      "end": 24,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 249,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 13,
+      "end": 17,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 250,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 29,
+      "end": 33,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 251,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 253,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 254,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 28,
+      "end": 32,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 257,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 21,
+      "end": 30,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 260,
+        "paragraph": 1,
+        "item": 1
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 261,
+        "paragraph": 2,
+        "item": 5
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 307,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 45,
+      "end": 51,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 311,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 31,
+      "end": 37,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 311,
+        "paragraph": 1,
+        "item": 3
+      },
+      "start": 12,
+      "end": 16,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 319,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 18,
+      "end": 32,
+      "quote": "参照适用拾得遗失物的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 319,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 33,
+      "end": 39,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 322,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 43,
+      "end": 47,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 324,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 17,
+      "end": 21,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 325,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 17,
+      "end": 23,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 332,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 30,
+      "end": 34,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 334,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 10,
+      "end": 14,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 336,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 45,
+      "end": 49,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 337,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 15,
+      "end": 21,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 351,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 12,
+      "end": 16,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 353,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 36,
+      "end": 42,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 359,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 21,
+      "end": 25,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 361,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 24,
+      "end": 28,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 384,
+        "paragraph": 1,
+        "item": 1
+      },
+      "start": 2,
+      "end": 6,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 386,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 55,
+      "end": 61,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 387,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 35,
+      "end": 37,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 387,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 38,
+      "end": 42,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 387,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 35,
+      "end": 37,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 387,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 38,
+      "end": 42,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 388,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 11,
+      "end": 13,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 388,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 14,
+      "end": 18,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 388,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 93,
+      "end": 99,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 393,
+        "paragraph": 1,
+        "item": 4
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 399,
+        "paragraph": 1,
+        "item": 2
+      },
+      "start": 25,
+      "end": 29,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 399,
+        "paragraph": 1,
+        "item": 6
+      },
+      "start": 0,
+      "end": 9,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 407,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 49,
+      "end": 55,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 423,
+        "paragraph": 1,
+        "item": 6
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 440,
+        "paragraph": 1,
+        "item": 7
+      },
+      "start": 0,
+      "end": 9,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 441,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 63,
+      "end": 69,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 449,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 458,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 61,
+      "end": 65,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 464,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 29,
+      "end": 33,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 465,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 23,
+      "end": 29,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 467,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 2,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 467,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 4,
+      "end": 8,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 467,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 39,
+      "end": 43,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 468,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 26,
+      "end": 30,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 483,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 12,
+      "end": 18,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 490,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 0,
+      "end": 9,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 494,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 49,
+      "end": 58,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 502,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 17,
+      "end": 23,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 514,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 12,
+      "end": 18,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 515,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 31,
+      "end": 37,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 518,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 12,
+      "end": 16,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 521,
+        "paragraph": 3,
+        "item": 0
+      },
+      "start": 8,
+      "end": 19,
+      "quote": "本章连带债务的有关规定",
+      "kind": "topic_within_node"
+    },
+    {
+      "source": {
+        "article": 522,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 524,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 61,
+      "end": 65,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 545,
+        "paragraph": 1,
+        "item": 3
+      },
+      "start": 2,
+      "end": 6,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 556,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 14,
+      "end": 30,
+      "quote": "适用债权转让、债务转移的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 557,
+        "paragraph": 1,
+        "item": 6
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 559,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 21,
+      "end": 27,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 563,
+        "paragraph": 1,
+        "item": 5
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 564,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 568,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 68,
+      "end": 72,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 570,
+        "paragraph": 1,
+        "item": 4
+      },
+      "start": 0,
+      "end": 4,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 590,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 41,
+      "end": 47,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 593,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 49,
+      "end": 53,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 600,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 15,
+      "end": 21,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 604,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 40,
+      "end": 46,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 612,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 36,
+      "end": 42,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 622,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 16,
+      "end": 25,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 622,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 32,
+      "end": 41,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 646,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 26,
+      "end": 39,
+      "quote": "参照适用买卖合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 647,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 21,
+      "end": 34,
+      "quote": "参照适用买卖合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 656,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 15,
+      "end": 29,
+      "quote": "参照适用供用电合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 682,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 37,
+      "end": 43,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 706,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 6,
+      "end": 15,
+      "quote": "法律、行政法规规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 751,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 40,
+      "end": 46,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 769,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 10,
+      "end": 24,
+      "quote": "本编第六章债权转让的有关规定",
+      "kind": "topic_within_node"
+    },
+    {
+      "source": {
+        "article": 808,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 8,
+      "end": 19,
+      "quote": "适用承揽合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 824,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 14,
+      "end": 25,
+      "quote": "适用货物运输的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 835,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 53,
+      "end": 59,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 842,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 56,
+      "end": 60,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 851,
+        "paragraph": 4,
+        "item": 0
+      },
+      "start": 27,
+      "end": 42,
+      "quote": "参照适用技术开发合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 859,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 13,
+      "end": 19,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 918,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 8,
+      "end": 19,
+      "quote": "适用保管合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 960,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 8,
+      "end": 21,
+      "quote": "参照适用委托合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 966,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 8,
+      "end": 21,
+      "quote": "参照适用委托合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 984,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 27,
+      "end": 38,
+      "quote": "适用委托合同的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 993,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 30,
+      "end": 34,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 995,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 16,
+      "end": 18,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 995,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 19,
+      "end": 23,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1001,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 62,
+      "end": 74,
+      "quote": "本编人格权保护的有关规定",
+      "kind": "topic_within_node"
+    },
+    {
+      "source": {
+        "article": 1001,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 35,
+      "end": 39,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1016,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 51,
+      "end": 57,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1017,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 49,
+      "end": 67,
+      "quote": "参照适用姓名权和名称权保护的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1019,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 70,
+      "end": 76,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1023,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 10,
+      "end": 25,
+      "quote": "参照适用肖像许可使用的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1023,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 10,
+      "end": 24,
+      "quote": "参照适用肖像权保护的有关规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1030,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 25,
+      "end": 38,
+      "quote": "本编有关个人信息保护的规定",
+      "kind": "topic_within_node"
+    },
+    {
+      "source": {
+        "article": 1030,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 39,
+      "end": 43,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1033,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 1,
+      "end": 7,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1035,
+        "paragraph": 1,
+        "item": 1
+      },
+      "start": 17,
+      "end": 28,
+      "quote": "法律、行政法规另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1049,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 29,
+      "end": 31,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1054,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 124,
+      "end": 126,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1072,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 28,
+      "end": 30,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1111,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 29,
+      "end": 31,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1111,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 65,
+      "end": 67,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1113,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 1,
+      "end": 20,
+      "quote": "本法第一编关于民事法律行为无效规定情形",
+      "kind": "topic_within_node"
+    },
+    {
+      "source": {
+        "article": 1122,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 2,
+      "end": 6,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1133,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 7,
+      "end": 9,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1147,
+        "paragraph": 1,
+        "item": 5
+      },
+      "start": 8,
+      "end": 12,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1149,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 9,
+      "end": 13,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1165,
+        "paragraph": 2,
+        "item": 0
+      },
+      "start": 2,
+      "end": 6,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1166,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 24,
+      "end": 28,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1178,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 2,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1178,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 3,
+      "end": 7,
+      "quote": "其他法律",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1194,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 35,
+      "end": 41,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1195,
+        "paragraph": 3,
+        "item": 0
+      },
+      "start": 36,
+      "end": 42,
+      "quote": "法律另有规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1208,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 26,
+      "end": 28,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1230,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 21,
+      "end": 25,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1232,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 5,
+      "end": 9,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1234,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 34,
+      "end": 38,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1234,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 82,
+      "end": 86,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1235,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 25,
+      "end": 29,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1244,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 9,
+      "end": 13,
+      "quote": "法律规定",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 0,
+      "end": 2,
+      "quote": "本法",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 16,
+      "end": 28,
+      "quote": "《中华人民共和国婚姻法》",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 29,
+      "end": 41,
+      "quote": "《中华人民共和国继承法》",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 42,
+      "end": 55,
+      "quote": "《中华人民共和国民法通则》",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 56,
+      "end": 68,
+      "quote": "《中华人民共和国收养法》",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 69,
+      "end": 81,
+      "quote": "《中华人民共和国担保法》",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 82,
+      "end": 94,
+      "quote": "《中华人民共和国合同法》",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 95,
+      "end": 107,
+      "quote": "《中华人民共和国物权法》",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 108,
+      "end": 122,
+      "quote": "《中华人民共和国侵权责任法》",
+      "kind": "general_or_external"
+    },
+    {
+      "source": {
+        "article": 1260,
+        "paragraph": 1,
+        "item": 0
+      },
+      "start": 123,
+      "end": 136,
+      "quote": "《中华人民共和国民法总则》",
+      "kind": "general_or_external"
+    }
+  ]
+}

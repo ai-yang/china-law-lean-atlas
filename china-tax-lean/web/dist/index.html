@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#172647" />
+    <meta
+      name="description"
+      content="可视化探索个人所得税、增值税和企业所得税的税额与法条规则。"
+    />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./calc.css" />
+    <link rel="stylesheet" href="./reader.css" />
+    <title>税研台 · 税法可视化研究台</title>
+  </head>
+  <body>
+    <a class="skip" href="#workspace">跳到主内容</a>
+    <header class="mast">
+      <div class="mast-inner">
+        <a class="brand" href="#calc/pit" aria-label="税研台首页"
+          ><img src="./mark.svg" width="36" height="36" alt="" />税研台</a
+        >
+        <nav class="main-nav" aria-label="主导航">
+          <a href="#calc/pit" data-nav="calc">测算工作台</a>
+          <a href="#law/pit" data-nav="law">法条与规则</a>
+          <a href="#about" data-nav="about">模型说明</a>
+        </nav>
+        <button class="search-open" id="search-open" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="m16 16 4.5 4.5" />
+          </svg>
+          <span>检索法条与规则</span><kbd>⌘ K</kbd>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="workspace" tabindex="-1">
+      <div class="loading" role="status">正在载入三部税法…</div>
+    </main>
+    <footer class="footer">
+      <div><strong>税研台</strong><span>中国内地税法研究</span></div>
+      <a href="#about">数据来源与模型口径</a>
+    </footer>
+    <dialog id="find-dialog" aria-labelledby="find-title">
+      <div class="dialog-top">
+        <h2 id="find-title">检索法条与规则</h2>
+        <button class="dialog-close" type="button" aria-label="关闭搜索">
+          ×
+        </button>
+      </div>
+      <form id="find-form">
+        <input
+          id="find-input"
+          type="search"
+          autocomplete="off"
+          placeholder="输入条号或关键词，如「留抵」"
+          aria-label="条号或关键词"
+          required
+        /><button type="submit">检索</button>
+      </form>
+      <div class="quick-terms">
+        <span>试试</span><button type="button">留抵</button
+        ><button type="button">综合所得</button
+        ><button type="button">公益性捐赠</button>
+      </div>
+    </dialog>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

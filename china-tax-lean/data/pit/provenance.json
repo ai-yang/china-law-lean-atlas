@@ -1,0 +1,22 @@
+{
+  "law": "中华人民共和国个人所得税法",
+  "latest_amendment": "2018-08-31",
+  "revision_effective": "2019-01-01",
+  "snapshot_date": "2026-11-26",
+  "amendment_decision": "https://guangxi.chinatax.gov.cn/xwdt/ztzl/lszt/gsgg/zcwj/202206/t20220607_368114.html",
+  "version_note": "2018年修法决定自2019年1月1日起施行。部分计税规则于2018年第四季度先行。此模型对应修法全面施行后的正文。",
+  "sources": [
+    {
+      "file": "raw/law.html",
+      "publisher": "国家税务总局政策法规库",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html",
+      "sha256": "442006d0f1157e381eb044c60a4cafad7bae30f5dcf3592d1bdf72d99a798cb7"
+    },
+    {
+      "file": "raw/tables.html",
+      "publisher": "北京市通州区人大常委会",
+      "url": "https://renda.bjtzh.gov.cn/renda/zlk/flfg/2026052914082770955/index.shtml",
+      "sha256": "9fa4e0953379d24a156fada57e242deffb08089eb372acf66ad9a86d98f1d544"
+    }
+  ]
+}

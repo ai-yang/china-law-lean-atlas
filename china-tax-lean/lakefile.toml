@@ -1,0 +1,13 @@
+name = "ChinaTaxStudy"
+version = "0.1.0"
+defaultTargets = ["ChinaTax", "tax"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "ChinaTax"
+
+[[lean_exe]]
+name = "tax"
+root = "Main"
